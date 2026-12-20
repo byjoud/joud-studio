@@ -1,639 +1,95 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>JOUD STUDIO — Creative Portfolio</title>
-
+<meta name="description" content="Joud Studio — applied linguistics, communication, research and creative projects.">
 <style>
-:root {
-    --cream: #F6F0E6;
-    --ink: #171717;
-    --blue: #2449FF;
-    --lime: #D8FF32;
-    --red: #FF4B35;
-    --purple: #A88BEE;
-}
-
-* {
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    background: var(--cream);
-    color: var(--ink);
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-::selection {
-    background: var(--lime);
-    color: var(--ink);
-}
-
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    padding: 24px 5%;
-    border-bottom: 2px solid;
-}
-
-nav a {
-    text-decoration: none;
-    color: inherit;
-    font-size: 13px;
-    font-weight: 800;
-    margin-right: 15px;
-}
-
-nav a:hover {
-    color: var(--blue);
-}
-
-.hero {
-    position: relative;
-    overflow: hidden;
-    padding: 65px 5%;
-    min-height: 80vh;
-}
-
-.label {
-    font-family: monospace;
-    font-size: 13px;
-    letter-spacing: 2px;
-}
-
-h1 {
-    font-size: clamp(65px, 17vw, 240px);
-    line-height: .8;
-    letter-spacing: -.075em;
-    margin: 55px 0 35px;
-}
-
-.blue {
-    color: var(--blue);
-}
-
-.sticker {
-    display: inline-block;
-    padding: 15px 20px;
-    background: var(--lime);
-    border: 2px solid;
-    font-weight: 900;
-    transform: rotate(-5deg);
-    box-shadow: 5px 5px var(--ink);
-}
-
-.hero p {
-    font-size: 23px;
-    line-height: 1.5;
-    max-width: 550px;
-}
-
-.star {
-    position: absolute;
-    right: 7%;
-    top: 10%;
-    font-size: clamp(55px, 10vw, 130px);
-    color: var(--red);
-    animation: spin 18s linear infinite;
-}
-
-@keyframes spin {
-    to { transform: rotate(360deg); }
-}
-
-.marquee {
-    overflow: hidden;
-    background: var(--red);
-    border-block: 2px solid;
-    padding: 22px 0;
-}
-
-.marquee-track {
-    display: flex;
-    width: max-content;
-    animation: move 22s linear infinite;
-}
-
-.marquee-track span {
-    white-space: nowrap;
-    font-size: 32px;
-    font-weight: 900;
-}
-
-@keyframes move {
-    to { transform: translateX(-50%); }
-}
-
-section {
-    padding: 90px 5%;
-}
-
-h2 {
-    font-size: clamp(40px, 8vw, 110px);
-    letter-spacing: -.065em;
-    line-height: .95;
-    margin: 20px 0 35px;
-}
-
-.about {
-    background: var(--blue);
-    color: white;
-}
-
-.about p {
-    max-width: 850px;
-    font-size: clamp(20px, 3vw, 32px);
-    line-height: 1.5;
-}
-
-.projects {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-}
-
-.project {
-    border: 2px solid var(--ink);
-    padding: 20px;
-    cursor: pointer;
-    color: var(--ink);
-    text-align: left;
-    font: inherit;
-    transition: transform .25s, box-shadow .25s;
-}
-
-.project:hover {
-    transform: translate(-5px, -5px);
-    box-shadow: 8px 8px var(--ink);
-}
-
-.project:focus-visible {
-    outline: 4px solid var(--blue);
-    outline-offset: 5px;
-}
-
-.one { background: var(--purple); }
-.two { background: var(--lime); }
-.three { background: var(--red); }
-.four { background: var(--blue); color: white; }
-
-.art {
-    height: 290px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    margin: 20px 0;
-}
-
-.poster {
-    background: var(--ink);
-    color: white;
-    padding: 25px;
-    font-size: clamp(25px, 4vw, 55px);
-    font-weight: 900;
-    line-height: .95;
-    transform: rotate(-8deg);
-    transition: transform .4s;
-}
-
-.poster span {
-    color: var(--lime);
-}
-
-.project:hover .poster {
-    transform: rotate(0) scale(1.05);
-}
-
-.globe {
-    width: 220px;
-    height: 220px;
-    position: relative;
-    border: 2px solid;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-}
-
-.globe::before {
-    content: "";
-    position: absolute;
-    inset: 0 25%;
-    border: 2px solid;
-    border-radius: 50%;
-}
-
-.globe::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: 50%;
-    border-top: 2px solid;
-}
-
-.globe b {
-    background: var(--ink);
-    color: var(--lime);
-    padding: 12px;
-    text-align: center;
-    width: 115%;
-    font-size: 24px;
-    transform: rotate(-12deg);
-    z-index: 1;
-}
-
-.sdg {
-    width: 220px;
-    height: 220px;
-    border-radius: 50%;
-    background: conic-gradient(
-        #D8FF32 0deg 45deg,
-        #2449FF 45deg 90deg,
-        #F6F0E6 90deg 135deg,
-        #171717 135deg 180deg,
-        #A88BEE 180deg 225deg,
-        #D8FF32 225deg 270deg,
-        #2449FF 270deg 315deg,
-        #F6F0E6 315deg 360deg
-    );
-    display: grid;
-    place-items: center;
-    transition: transform .6s;
-}
-
-.sdg b {
-    display: grid;
-    place-items: center;
-    width: 145px;
-    height: 145px;
-    background: var(--red);
-    border-radius: 50%;
-    font-size: 48px;
-}
-
-.project:hover .sdg {
-    transform: rotate(15deg);
-}
-
-.letters {
-    position: relative;
-    font-family: Georgia, serif;
-    font-style: italic;
-    font-size: 150px;
-    letter-spacing: -15px;
-}
-
-.lens {
-    position: absolute;
-    right: -20px;
-    top: 10px;
-    width: 80px;
-    height: 80px;
-    border: 5px solid var(--lime);
-    border-radius: 50%;
-}
-
-.lens::after {
-    content: "";
-    position: absolute;
-    width: 55px;
-    height: 7px;
-    background: var(--lime);
-    transform: rotate(45deg);
-    top: 78px;
-    left: 52px;
-}
-
-.project-bottom {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 15px;
-    border-top: 1px solid;
-    padding-top: 20px;
-}
-
-.project h3 {
-    font-size: clamp(19px, 2.5vw, 34px);
-    margin: 0;
-}
-
-.arrow {
-    font-size: 32px;
-}
-
-dialog {
-    background: var(--cream);
-    color: var(--ink);
-    border: 2px solid;
-    padding: 35px;
-    width: min(700px, 90vw);
-    max-height: 85vh;
-    overflow: auto;
-    box-shadow: 10px 10px var(--blue);
-}
-
-dialog::backdrop {
-    background: rgba(0,0,0,.75);
-}
-
-.close {
-    float: right;
-    background: var(--ink);
-    color: white;
-    border: 0;
-    font-size: 25px;
-    padding: 8px 15px;
-    cursor: pointer;
-}
-
-dialog h3 {
-    font-size: clamp(30px, 5vw, 55px);
-    letter-spacing: -2px;
-}
-
-dialog p {
-    font-size: 18px;
-    line-height: 1.7;
-}
-
-.skills {
-    background: var(--lime);
-    border-block: 2px solid;
-}
-
-.skill-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.skill-list span {
-    border: 2px solid;
-    padding: 15px 20px;
-    font-weight: bold;
-    font-size: 18px;
-    transition: .2s;
-}
-
-.skill-list span:hover {
-    background: var(--ink);
-    color: var(--lime);
-}
-
-footer {
-    background: var(--ink);
-    color: white;
-    padding: 70px 5%;
-}
-
-footer h2 {
-    color: var(--lime);
-}
-
-@media (max-width: 650px) {
-    .projects {
-        grid-template-columns: 1fr;
-    }
-
-    .art {
-        height: 240px;
-    }
-
-    .hero {
-        min-height: auto;
-    }
-
-    .star {
-        top: 100px;
-    }
-
-    section {
-        padding: 60px 5%;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-        animation: none !important;
-        transition: none !important;
-        scroll-behavior: auto !important;
-    }
-}
+:root{--paper:#f6f0e6;--ink:#171717;--blue:#2449ff;--lime:#d8ff32;--red:#ff4b35;--purple:#a88bee;--border:2px solid var(--ink);--shadow:6px 6px 0 var(--ink)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px Arial,Helvetica,sans-serif}button,a{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #fd6b0b;outline-offset:5px}a{text-decoration:none}button:disabled{cursor:default}button:active{transform:translate(2px,2px)}::selection{background:var(--lime);color:var(--ink)}[hidden]{display:none!important}h1,h2,h3,p{margin:0}h2{font-size:clamp(38px,7vw,90px);letter-spacing:-.07em;line-height:.95}p{line-height:1.6}.mono{font:700 11px/1.4 monospace;letter-spacing:.12em;text-transform:uppercase}.wrap{width:min(1440px,100%);margin:auto}.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 4%;background:var(--paper);border-bottom:var(--border)}.brand{font-size:16px;font-weight:900;letter-spacing:-.05em;white-space:nowrap}.brand i{font-style:normal;color:var(--blue);font-size:22px}.nav{display:flex;gap:22px;font-size:12px;font-weight:900;align-items:center}.nav a:hover{text-decoration:underline}.mode{display:flex;align-items:center;border:var(--border);background:white;padding:3px;gap:2px}.mode button{border:0;background:transparent;font-size:11px;font-weight:900;padding:8px 10px;white-space:nowrap}.mode button[aria-pressed=true]{color:white;background:var(--ink)}.hero{border-bottom:var(--border);padding:36px 4% 30px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:22px;align-items:center}.hero h1{font-size:clamp(88px,14.2vw,220px);font-weight:950;letter-spacing:-.095em;line-height:.76;margin:26px 0 24px}.hero h1 span{color:var(--blue);display:block}.hero-intro{font-size:clamp(17px,2vw,25px);max-width:580px;line-height:1.45;margin:22px 0}.status{display:inline-flex;align-items:center;gap:8px;border:var(--border);background:var(--lime);padding:7px 12px;box-shadow:3px 3px var(--ink)}.status:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink)}.action{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:var(--border);background:var(--lime);font-weight:900;padding:13px 18px;box-shadow:3px 3px var(--ink);transition:transform .16s,box-shadow .16s;min-height:44px}.action:hover{transform:translate(-2px,-2px);box-shadow:5px 5px var(--ink)}.action.alt{background:var(--paper)}.action.dark{background:var(--ink);color:white;box-shadow:none}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.desk{position:relative;background:var(--blue);border:var(--border);box-shadow:var(--shadow);min-height:400px;padding:52px 15px 18px;display:grid;align-content:center;justify-items:stretch;isolation:isolate;background-image:linear-gradient(#ffffff23 1px,transparent 1px),linear-gradient(90deg,#ffffff23 1px,transparent 1px);background-size:26px 26px}.deskbar{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;padding:10px;background:var(--ink);color:white}.deskbar span{font-size:14px;letter-spacing:3px}.filegrid{display:grid;grid-template-columns:1fr 1fr;gap:13px;z-index:2}.file{border:var(--border);background:var(--paper);padding:14px 8px 9px;display:grid;justify-items:center;gap:8px;box-shadow:3px 3px var(--ink);min-height:115px;font-size:12px;font-weight:900;transition:transform .2s}.file:nth-child(2){background:var(--purple);transform:rotate(3deg)}.file:nth-child(3){background:var(--lime);transform:rotate(-3deg)}.file:nth-child(4){background:var(--red)}.file:hover{transform:translateY(-6px) rotate(0)}.file-icon{font-size:35px;line-height:1}.desk-note{color:white;text-align:center;margin-top:24px}.secret{position:absolute;right:10px;bottom:8px;color:var(--lime);background:none;border:0;font-size:26px;animation:spin 11s linear infinite;z-index:3}@keyframes spin{to{rotate:360deg}}.secret:hover{color:white}.marquee{background:var(--lime);border-bottom:var(--border);overflow:hidden;white-space:nowrap;font-size:clamp(18px,3vw,34px);font-weight:900;letter-spacing:-.05em;padding:10px 0}.track{display:inline-flex;min-width:max-content;animation:marquee 25s linear infinite}.track span{padding-right:28px}@keyframes marquee{to{transform:translateX(-50%)}}.section{padding:66px 4%;border-bottom:var(--border)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:28px}.section-head .mono{margin-bottom:10px}.hint{max-width:230px;line-height:1.5;font-size:13px}.about{background:var(--purple);display:grid;grid-template-columns:1fr 1.3fr;gap:30px}.about p{font-size:clamp(18px,2.4vw,30px)}.about p+p{margin-top:16px}.project-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.project-tile{min-width:0;perspective:1200px;height:370px}.flip-inner{position:relative;height:100%;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,.8,.2,1)}.project-tile.is-flipped .flip-inner{transform:rotateY(180deg)}.face{position:absolute;inset:0;padding:14px;border:var(--border);box-shadow:4px 4px var(--ink);backface-visibility:hidden;display:flex;flex-direction:column;gap:12px;overflow:hidden}.front{background:var(--purple)}.project-tile:nth-child(2) .front{background:var(--lime)}.project-tile:nth-child(3) .front{background:var(--red)}.project-tile:nth-child(4) .front{background:var(--blue);color:white}.art{flex:1;display:grid;place-items:center;min-height:120px;overflow:hidden}.poster{font-size:clamp(22px,2.8vw,42px);letter-spacing:-.065em;font-weight:900;line-height:.95;background:var(--ink);color:white;padding:14px;transform:rotate(-7deg)}.poster span{color:var(--lime)}.globe{width:135px;height:135px;border:2px solid;border-radius:50%;display:grid;place-items:center;background:repeating-linear-gradient(0deg,transparent 0 20px,var(--ink) 20px 22px);position:relative}.globe:before{content:"";position:absolute;inset:-2px 24%;border:2px solid;border-radius:50%}.globe b{z-index:1;background:var(--ink);color:var(--lime);padding:8px;text-align:center;transform:rotate(-10deg);font-size:17px}.sdg{width:145px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--lime) 0 45deg,var(--blue) 45deg 90deg,var(--paper) 90deg 135deg,var(--ink) 135deg 180deg,var(--purple) 180deg 225deg,var(--lime) 225deg 270deg,var(--blue) 270deg 315deg,var(--paper) 315deg 360deg)}.sdg b{display:grid;place-items:center;width:90px;aspect-ratio:1;background:var(--red);border-radius:50%;font-size:28px}.letters{font:italic 115px/.85 Georgia,serif;letter-spacing:-.15em;position:relative;padding-right:15px}.letters:after{content:"";position:absolute;right:0;top:0;width:53px;aspect-ratio:1;border:4px solid var(--lime);border-radius:50%;box-shadow:19px 19px 0 -21px var(--lime)}.face h3{font-size:clamp(21px,2.2vw,31px);letter-spacing:-.06em;line-height:1}.flip-btn{margin-top:auto;border:var(--border);background:var(--paper);padding:10px;font-weight:900;text-align:left;color:var(--ink);display:flex;justify-content:space-between;align-items:center}.back{transform:rotateY(180deg);background:var(--paper);overflow:auto}.back p{font-size:13px;line-height:1.48}.back h3{font-size:24px}.back .flip-btn{flex-shrink:0}.skills{background:var(--lime)}.skill-list{display:flex;flex-wrap:wrap;gap:12px}.skill-list span{border:var(--border);padding:13px 17px;font-size:18px;font-weight:900;background:var(--paper);box-shadow:3px 3px var(--ink);transition:transform .2s}.skill-list span:hover{transform:rotate(-4deg) translateY(-3px);background:var(--ink);color:var(--lime)}.footer{background:var(--ink);color:var(--paper);padding:60px 4% 26px}.footer h2{color:var(--lime);margin:14px 0}.footer p{margin-bottom:18px}.footer-email{display:inline-block;font-size:clamp(17px,3vw,32px);overflow-wrap:anywhere;color:var(--lime);border-bottom:1px solid;margin-bottom:24px}.footer .action{border-color:var(--paper);color:var(--ink);box-shadow:3px 3px white}.footer-bottom{border-top:1px solid #ffffff44;margin-top:40px;padding-top:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.windows{position:fixed;inset:0;z-index:60;pointer-events:none}.window{pointer-events:auto;position:absolute;top:15%;left:50%;width:min(480px,calc(100vw - 28px));max-height:80vh;background:var(--paper);border:var(--border);box-shadow:8px 8px var(--ink);display:flex;flex-direction:column;overflow:hidden}.window-title{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 10px;background:var(--ink);color:white;cursor:grab;touch-action:none;user-select:none}.window-title:active{cursor:grabbing}.window-title button{border:1px solid white;background:var(--red);color:var(--ink);width:32px;height:32px;font-weight:900;font-size:22px}.window-content{padding:24px;overflow:auto;min-height:100px}.window-content h3{font-size:32px;letter-spacing:-.06em;margin-bottom:12px}.window-content p+p{margin-top:12px}.window-content .action{margin-top:16px}.window-content .project-link{display:block;width:100%;text-align:left;border:var(--border);background:white;padding:13px;margin-top:8px;font-weight:900}.window-content .project-link:hover{background:var(--lime)}.cursor{position:fixed;pointer-events:none;z-index:200;width:33px;height:33px;border:2px solid var(--blue);border-radius:50%;transform:translate(-50%,-50%);display:none;mix-blend-mode:difference}.cursor.hot{background:#d8ff3266;scale:1.25;border-color:var(--lime)}.drag-tip{font-size:11px;margin-top:15px;color:#555}.pro-only{display:none}.professional{--paper:#fff;--ink:#20252b;--blue:#233f69;--lime:#e8edf3;--purple:#edf1f6;--red:#d7e1ec;--border:1px solid #d4dce5;--shadow:none}.professional .creative-only,.professional .desk,.professional .cursor,.professional .secret,.professional .marquee{display:none!important}.professional .pro-only{display:block}.professional .hero-grid{display:block}.professional .hero{padding-top:68px;padding-bottom:68px}.professional .hero h1{font-size:clamp(58px,10vw,118px);letter-spacing:-.065em;line-height:.94}.professional .hero h1 span{display:inline}.professional .status,.professional .action,.professional .face,.professional .skill-list span{box-shadow:none}.professional .about,.professional .skills{background:#f4f6f8}.professional .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.professional .project-tile{height:auto;perspective:none}.professional .flip-inner{transform:none!important;display:block}.professional .face{position:relative;transform:none;backface-visibility:visible;background:white!important;color:var(--ink)!important}.professional .front{display:none}.professional .back .flip-btn{display:none}.professional .back p{font-size:15px}.professional .footer{background:#20252b}.professional .footer h2,.professional .footer-email{color:white}.professional .footer .action{color:#20252b;box-shadow:none}.professional .skill-list span:hover{transform:none}.professional .section{padding-block:50px}
+@media(max-width:980px){.hero-grid{grid-template-columns:1fr 1fr}.hero h1{font-size:clamp(75px,13.5vw,150px)}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-tile{height:355px}.nav{gap:12px}.desk{min-height:360px}}
+@media(max-width:650px){.topbar{position:relative;flex-wrap:wrap}.nav{order:3;width:100%;justify-content:space-between;border-top:var(--border);padding-top:9px}.mode button{padding:8px;font-size:10px}.hero-grid,.about{grid-template-columns:1fr}.hero h1{font-size:clamp(83px,20vw,135px);margin:26px 0}.hero{padding-top:23px}.desk{min-height:315px}.section{padding:44px 4%}.section-head{display:block}.hint{margin-top:12px}.project-grid,.professional .project-grid{grid-template-columns:1fr}.project-tile{height:350px}.window{top:8%;width:calc(100vw - 24px)}.about{gap:20px}.footer{padding-top:42px}.skill-list span{font-size:15px;padding:10px}.professional .hero{padding-block:40px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(pointer:fine){body:not(.professional) .cursor.visible{display:block}}
 </style>
 </head>
-
 <body>
-
-<nav>
-    <strong>JOUD STUDIO™</strong>
-    <div>
-        <a href="#about">ABOUT</a>
-        <a href="#work">WORK</a>
-        <a href="#skills">SKILLS</a>
-        <a href="#contact">CONTACT</a>
-    </div>
+<nav class="topbar" aria-label="Main navigation">
+<a class="brand" href="#home"><i>✳</i> JOUD STUDIO™</a>
+<div class="nav"><a href="#about">ABOUT</a><a href="#work">WORK</a><a href="#skills">SKILLS</a><a href="#contact">CONTACT</a></div>
+<div class="mode" role="group" aria-label="Portfolio display mode"><button id="creative" aria-pressed="true">CREATIVE</button><button id="professional" aria-pressed="false">PROFESSIONAL</button></div>
 </nav>
-
-<header class="hero">
-    <div class="label">INDEPENDENT CREATIVE PORTFOLIO / 2026</div>
-    <div class="star" aria-hidden="true">✳</div>
-
-    <h1>JOUD<br><span class="blue">STUDIO.</span></h1>
-
-    <span class="sticker">NOT YOUR AVERAGE PORTFOLIO.</span>
-
-    <p>Exploring the intersection of language, creativity, communication and ideas.</p>
-</header>
-
-<div class="marquee">
-    <div class="marquee-track">
-        <span>LANGUAGE ✳ CREATIVITY ✳ COMMUNICATION ✳ THINK DIFFERENTLY ✳ </span>
-        <span aria-hidden="true">LANGUAGE ✳ CREATIVITY ✳ COMMUNICATION ✳ THINK DIFFERENTLY ✳ </span>
-    </div>
+<header id="home" class="hero">
+<div class="wrap hero-grid"><div>
+<span class="status mono">Available for CO-OP 2027</span>
+<h1 class="creative-only">JOUD <span>STUDIO.</span></h1>
+<h1 class="pro-only">Joud <span>Alghamdi.</span></h1>
+<p class="hero-intro">Exploring the intersection of language, creativity, communication and ideas.</p>
+<div class="hero-actions"><a class="action" href="#work">EXPLORE THE WORK ↘</a><a class="action alt" href="./JoudAlghamdiCv.pdf" target="_blank" rel="noopener noreferrer">VIEW CV ↗</a></div>
 </div>
-
-<section class="about" id="about">
-    <div class="label">01 / THE PERSON BEHIND THE STUDIO</div>
-    <h2>WHO AM I?</h2>
-    <p>I'm Joud, an Applied Linguistics student at Princess Nourah University with a curiosity for ideas, communication and the way people connect.</p>
-    <p>I enjoy exploring how language, creativity and research can turn ideas into meaningful experiences.</p>
-</section>
-
-<section id="work">
-    <div class="label">02 / THE PROJECT ARCHIVE</div>
-    <h2>SELECTED WORK.</h2>
-
-    <div class="projects">
-
-        <button class="project one" onclick="openProject(0)">
-            <div class="label">01 / CAMPAIGN</div>
-            <div class="art">
-                <div class="poster">
-                    MIND<br>YOUR<br><span>LANGUAGE.</span>
-                </div>
-            </div>
-            <div class="project-bottom">
-                <h3>Mind Your Language</h3>
-                <span class="arrow">↗</span>
-            </div>
-        </button>
-
-        <button class="project two" onclick="openProject(1)">
-            <div class="label">02 / AWARENESS</div>
-            <div class="art">
-                <div class="globe">
-                    <b>EVERY LIFE<br>MATTERS.</b>
-                </div>
-            </div>
-            <div class="project-bottom">
-                <h3>Every Life Matters</h3>
-                <span class="arrow">↗</span>
-            </div>
-        </button>
-
-        <button class="project three" onclick="openProject(2)">
-            <div class="label">03 / SUSTAINABILITY</div>
-            <div class="art">
-                <div class="sdg"><b>SDG</b></div>
-            </div>
-            <div class="project-bottom">
-                <h3>SDG Project</h3>
-                <span class="arrow">↗</span>
-            </div>
-        </button>
-
-        <button class="project four" onclick="openProject(3)">
-            <div class="label">04 / RESEARCH</div>
-            <div class="art">
-                <div class="letters">
-                    Aa
-                    <div class="lens"></div>
-                </div>
-            </div>
-            <div class="project-bottom">
-                <h3>Research & Language</h3>
-                <span class="arrow">↗</span>
-            </div>
-        </button>
-
-    </div>
-</section>
-
-<section class="skills" id="skills">
-    <div class="label">03 / MY CAPABILITIES</div>
-    <h2>WHAT I BRING.</h2>
-
-    <div class="skill-list">
-        <span>Communication</span>
-        <span>Academic Research</span>
-        <span>Content Writing</span>
-        <span>Linguistic Analysis</span>
-        <span>Presentations</span>
-        <span>Creative Thinking</span>
-        <span>Cross-Cultural Communication</span>
-        <span>Team Collaboration</span>
-    </div>
-</section>
-
-
-<footer id="contact">
-    <div class="label">04 / AVAILABLE FOR CO-OP 2027</div>
-
-    <h2>LET'S<br>CONNECT.</h2>
-
-    <p>Good ideas start with a conversation.</p>
-
-    <hr>
-
-    <div style="margin:35px 0;">
-        <div class="label">EMAIL ME</div>
-
-        <a href="mailto:joudy4450pnu@gmail.com"
-           style="color:#D8FF32; font-size:clamp(18px,3vw,30px); overflow-wrap:anywhere;">
-            joudy4450pnu@gmail.com ↗
-        </a>
-    </div>
-
-    
-<a href="./JoudAlghamdiCv.pdf"
-   target="_blank"
-   rel="noopener noreferrer"
-   style="display:inline-block;
-   background:#D8FF32;
-   color:#171717;
-   padding:20px 30px;
-   font-weight:900;
-   text-decoration:none;">
-    VIEW MY CV ↗
-</a>
-
-    <p style="margin-top:40px;">
-        Riyadh, Saudi Arabia
-    </p>
-
-    <hr>
-
-    <p>© 2026 JOUD STUDIO — DESIGNED WITH PURPOSE.</p>
-</footer>
-
-<dialog id="projectDialog" aria-labelledby="projectTitle">
-    <button class="close" aria-label="Close project" onclick="document.getElementById('projectDialog').close()">×</button>
-    <div class="label" id="projectCategory"></div>
-    <h3 id="projectTitle"></h3>
-    <p id="projectDescription"></p>
-    <hr>
-    <strong>AREAS EXPLORED</strong>
-    <p id="projectSkills"></p>
-</dialog>
-
+<div class="desk creative-only" aria-label="Interactive studio desktop">
+<div class="deskbar"><b class="mono">JOUD / WORKSPACE</b><span aria-hidden="true">● ● ●</span></div>
+<div class="filegrid">
+<button class="file" data-window="about"><span class="file-icon" aria-hidden="true">☺</span>ABOUT ME</button>
+<button class="file" data-window="work"><span class="file-icon" aria-hidden="true">▰</span>PROJECT ARCHIVE</button>
+<button class="file" data-window="cv"><span class="file-icon" aria-hidden="true">▤</span>MY CV</button>
+<button class="file" data-window="skills"><span class="file-icon" aria-hidden="true">✷</span>SKILLS</button>
+</div>
+<p class="desk-note mono">Open a file. Move a window. Explore.</p>
+<button class="secret" data-window="secret" aria-label="Discover a hidden message">✳</button>
+</div></div>
+</header>
+<div class="marquee creative-only" aria-hidden="true"><div class="track"><span>LANGUAGE ✳ CREATIVITY ✳ COMMUNICATION ✳ THINK DIFFERENTLY ✳</span><span>LANGUAGE ✳ CREATIVITY ✳ COMMUNICATION ✳ THINK DIFFERENTLY ✳</span></div></div>
+<section id="about" class="section about"><div><h2>WHO AM I?</h2></div><div id="about-copy"><p>I'm Joud, an Applied Linguistics student at Princess Nourah University with a curiosity for ideas, communication and the way people connect.</p><p>I enjoy exploring how language, creativity and research can turn ideas into meaningful experiences.</p></div></section>
+<section id="work" class="section"><div class="section-head"><div><h2>SELECTED WORK.</h2></div><p class="hint creative-only">Flip a project card to discover its story and the skills behind it.</p></div><div id="project-grid" class="project-grid"></div></section>
+<section id="skills" class="section skills"><div class="section-head"><h2>WHAT I BRING.</h2></div><div class="skill-list" id="skill-list"><span>Communication</span><span>Academic Research</span><span>Content Writing</span><span>Linguistic Analysis</span><span>Presentations</span><span>Creative Thinking</span><span>Cross-Cultural Communication</span><span>Team Collaboration</span></div></section>
+<footer id="contact" class="footer"><span class="mono">Available for CO-OP 2027</span><h2>LET'S<br>CONNECT.</h2><p>Good ideas start with a conversation.</p><a class="footer-email" href="mailto:joudy4450pnu@gmail.com">joudy4450pnu@gmail.com ↗</a><div class="hero-actions"><a class="action" href="./JoudAlghamdiCv.pdf" target="_blank" rel="noopener noreferrer">VIEW MY CV ↗</a><button class="action alt" id="surprise">SURPRISE ME ✳</button></div><div class="footer-bottom mono"><span>Riyadh, Saudi Arabia</span><span>© 2026 JOUD STUDIO — DESIGNED WITH PURPOSE.</span></div></footer>
+<div class="windows" id="windows" aria-label="Open studio windows"></div><div id="cursor" class="cursor" aria-hidden="true"></div>
 <script>
-const projects = [
-    {
-        category: "01 / LINGUISTIC AWARENESS CAMPAIGN",
-        title: "Mind Your Language",
-        description: "An academic awareness campaign exploring how language can reinforce mental health stigma, with a focus on labeling, negative connotations and the importance of responsible communication.",
-        skills: "Linguistic analysis, awareness campaigns, presentation design and teamwork."
-    },
-    {
-        category: "02 / ENVIRONMENTAL AWARENESS",
-        title: "Every Life Matters",
-        description: "An academic awareness project exploring animals, environmental responsibility and the role of communication in encouraging awareness.",
-        skills: "Awareness communication, creative presentation and collaboration."
-    },
-    {
-        category: "03 / SUSTAINABLE DEVELOPMENT",
-        title: "SDG Project",
-        description: "An academic project exploring the United Nations Sustainable Development Goals and the importance of sustainability.",
-        skills: "Research, sustainability awareness and academic communication."
-    },
-    {
-        category: "04 / ACADEMIC RESEARCH",
-        title: "Research & Language",
-        description: "A collection of academic work exploring applied linguistics, language analysis and research methods.",
-        skills: "Academic research, critical thinking, linguistic analysis and academic writing."
-    }
+const projects=[
+{category:"LINGUISTIC AWARENESS CAMPAIGN",title:"Mind Your Language",description:"An academic awareness campaign exploring how language can reinforce mental health stigma, with a focus on labeling, negative connotations and the importance of responsible communication.",skills:"Linguistic analysis, awareness campaigns, presentation design and teamwork.",art:'<div class="poster">MIND<br>YOUR<br><span>LANGUAGE.</span></div>'},
+{category:"ENVIRONMENTAL AWARENESS",title:"Every Life Matters",description:"An academic awareness project exploring animals, environmental responsibility and the role of communication in encouraging awareness.",skills:"Awareness communication, creative presentation and collaboration.",art:'<div class="globe"><b>EVERY LIFE<br>MATTERS.</b></div>'},
+{category:"SUSTAINABLE DEVELOPMENT",title:"SDG Project",description:"An academic project exploring the United Nations Sustainable Development Goals and the importance of sustainability.",skills:"Research, sustainability awareness and academic communication.",art:'<div class="sdg"><b>SDG</b></div>'},
+{category:"ACADEMIC RESEARCH",title:"Research & Language",description:"A collection of academic work exploring applied linguistics, language analysis and research methods.",skills:"Academic research, critical thinking, linguistic analysis and academic writing.",art:'<div class="letters">Aa</div>'}
 ];
-
-function openProject(index) {
-    const project = projects[index];
-
-    document.getElementById("projectCategory").textContent = project.category;
-    document.getElementById("projectTitle").textContent = project.title;
-    document.getElementById("projectDescription").textContent = project.description;
-    document.getElementById("projectSkills").textContent = project.skills;
-
-    document.getElementById("projectDialog").showModal();
+const grid=document.getElementById('project-grid');
+for(const [i,p] of projects.entries()){
+const tile=document.createElement('article');tile.className='project-tile';
+tile.innerHTML='<div class="flip-inner"><div class="face front"><div class="mono">'+p.category+'</div><div class="art" aria-hidden="true">'+p.art+'</div><h3>'+p.title+'</h3><button class="flip-btn flip-open" aria-expanded="false">FLIP FOR DETAILS <span aria-hidden="true">⟳</span></button></div><div class="face back" inert><div class="mono">'+p.category+'</div><h3>'+p.title+'</h3><p>'+p.description+'</p><div class="mono">Areas explored</div><p>'+p.skills+'</p><button class="flip-btn flip-close">FLIP BACK <span aria-hidden="true">⟳</span></button></div></div>';
+const front=tile.querySelector('.front'),back=tile.querySelector('.back'),open=tile.querySelector('.flip-open'),close=tile.querySelector('.flip-close');
+function flip(on){tile.classList.toggle('is-flipped',on);front.inert=on;back.inert=!on;open.setAttribute('aria-expanded',String(on));(on?close:open).focus({preventScroll:true})}
+open.onclick=()=>flip(true);close.onclick=()=>flip(false);grid.append(tile)
 }
+const winContainer=document.getElementById('windows');let z=60,n=0;
+const about=document.getElementById('about-copy').innerHTML;
+const skillTexts=Array.from(document.querySelectorAll('#skill-list span'),x=>x.textContent);
+const content={
+about:{title:'ABOUT ME',html:'<h3>Meet Joud.</h3>'+about},
+work:{title:'PROJECT ARCHIVE',html:'<h3>Selected work.</h3>'+projects.map((p,i)=>'<button class="project-link" data-project="'+i+'">'+p.title+' ↗</button>').join('')},
+cv:{title:'MY CV',html:'<h3>Curriculum Vitae</h3><p>View my current CV as a PDF.</p><a class="action" href="./JoudAlghamdiCv.pdf" target="_blank" rel="noopener noreferrer">OPEN CV ↗</a>'},
+skills:{title:'SKILLS',html:'<h3>What I bring.</h3><p>'+skillTexts.join(' · ')+'</p>'},
+secret:{title:'SECRET FOUND!',html:'<h3>Nice find. ✳</h3><p>Good ideas start with a conversation.</p><p>Thank you for exploring Joud Studio.</p><a class="action" href="mailto:joudy4450pnu@gmail.com">SAY HELLO ↗</a>'}
+};
+function openWindow(key,trigger){
+const old=document.querySelector('.window[data-key="'+key+'"]');if(old){old.style.zIndex=++z;old.querySelector('button').focus();return}
+let data=content[key];if(key.startsWith('project-')){const p=projects[Number(key.split('-')[1])];if(!p)return;data={title:p.category,html:'<h3>'+p.title+'</h3><p>'+p.description+'</p><p class="mono" style="margin-top:18px">AREAS EXPLORED</p><p>'+p.skills+'</p>'}}
+if(!data)return;
+const w=document.createElement('div');w.className='window';w.dataset.key=key;w.setAttribute('role','dialog');w.setAttribute('aria-label',data.title);w.style.zIndex=++z;
+w.innerHTML='<div class="window-title"><b class="mono">'+data.title+'</b><button aria-label="Close window">×</button></div><div class="window-content">'+data.html+'<p class="drag-tip creative-only">Drag the title bar to move this window.</p></div>';
+winContainer.append(w);const bar=w.querySelector('.window-title'),close=w.querySelector('.window-title button');const offset=(n++%4)*20;
+w.style.left=Math.max(12,Math.min((innerWidth-w.offsetWidth)/2+offset,innerWidth-w.offsetWidth-12))+'px';w.style.top=Math.max(12,Math.min(innerHeight*.13+offset,innerHeight-w.offsetHeight-12))+'px';
+const dismiss=()=>{w.remove();if(trigger?.isConnected)trigger.focus({preventScroll:true})};close.onclick=dismiss;w.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();dismiss()}});
+w.addEventListener('pointerdown',()=>w.style.zIndex=++z);bar.addEventListener('pointerdown',e=>{if(e.target.closest('button')||e.button!==0)return;const rect=w.getBoundingClientRect();const dx=e.clientX-rect.left,dy=e.clientY-rect.top;bar.setPointerCapture(e.pointerId);function move(m){w.style.left=Math.max(0,Math.min(m.clientX-dx,innerWidth-w.offsetWidth))+'px';w.style.top=Math.max(0,Math.min(m.clientY-dy,innerHeight-44))+'px'}function stop(){bar.removeEventListener('pointermove',move);bar.removeEventListener('pointerup',stop);bar.removeEventListener('pointercancel',stop)}bar.addEventListener('pointermove',move);bar.addEventListener('pointerup',stop);bar.addEventListener('pointercancel',stop)});
+w.querySelectorAll('[data-project]').forEach(b=>b.onclick=()=>openWindow('project-'+b.dataset.project,b));close.focus({preventScroll:true});
+}
+document.querySelectorAll('[data-window]').forEach(b=>b.onclick=()=>openWindow(b.dataset.window,b));
+document.getElementById('surprise').onclick=e=>openWindow('secret',e.currentTarget);
+function setMode(pro){document.body.classList.toggle('professional',pro);document.getElementById('professional').setAttribute('aria-pressed',String(pro));document.getElementById('creative').setAttribute('aria-pressed',String(!pro));document.querySelectorAll('.project-tile').forEach(tile=>{tile.classList.remove('is-flipped');tile.querySelector('.front').inert=pro;tile.querySelector('.back').inert=!pro;tile.querySelector('.flip-open').setAttribute('aria-expanded','false')});winContainer.replaceChildren();try{localStorage.setItem('joud-mode',pro?'professional':'creative')}catch{}}
+document.getElementById('professional').onclick=()=>setMode(true);document.getElementById('creative').onclick=()=>setMode(false);try{if(localStorage.getItem('joud-mode')==='professional')setMode(true)}catch{}
+addEventListener('resize',()=>{document.querySelectorAll('.window').forEach(w=>{const r=w.getBoundingClientRect();w.style.left=Math.max(0,Math.min(r.left,innerWidth-r.width))+'px';w.style.top=Math.max(0,Math.min(r.top,innerHeight-44))+'px'})});
+const cursor=document.getElementById('cursor');addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;cursor.classList.add('visible');cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';cursor.classList.toggle('hot',Boolean(e.target.closest('a,button')))});document.addEventListener('pointerleave',()=>cursor.classList.remove('visible'));
 </script>
-
 </body>
 </html>
