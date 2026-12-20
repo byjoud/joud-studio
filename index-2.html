@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOUD STUDIO — Creative Portfolio</title>
+<meta name="description" content="Joud Studio — applied linguistics, communication, research and creative projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f6f0e6;--ink:#171717;--blue:#2449ff;--lime:#d8ff32;--red:#ff4b35;--purple:#a88bee;--border:2px solid var(--ink);--shadow:6px 6px 0 var(--ink)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px Arial,Helvetica,sans-serif}button,a{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #fd6b0b;outline-offset:5px}a{text-decoration:none}button:disabled{cursor:default}button:active{transform:translate(2px,2px)}::selection{background:var(--lime);color:var(--ink)}[hidden]{display:none!important}h1,h2,h3,p{margin:0}h2{font-size:clamp(38px,7vw,90px);letter-spacing:-.07em;line-height:.95}p{line-height:1.6}.mono{font:700 11px/1.4 monospace;letter-spacing:.12em;text-transform:uppercase}.wrap{width:min(1440px,100%);margin:auto}.topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 4%;background:var(--paper);border-bottom:var(--border)}.brand{font-size:16px;font-weight:900;letter-spacing:-.05em;white-space:nowrap}.brand i{font-style:normal;color:var(--blue);font-size:22px}.nav{display:flex;gap:22px;font-size:12px;font-weight:900;align-items:center}.nav a:hover{text-decoration:underline}.mode{display:flex;align-items:center;border:var(--border);background:white;padding:3px;gap:2px}.mode button{border:0;background:transparent;font-size:11px;font-weight:900;padding:8px 10px;white-space:nowrap}.mode button[aria-pressed=true]{color:white;background:var(--ink)}.hero{border-bottom:var(--border);padding:36px 4% 30px;position:relative;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:22px;align-items:center}.hero h1{font-size:clamp(88px,14.2vw,220px);font-weight:950;letter-spacing:-.095em;line-height:.76;margin:26px 0 24px}.hero h1 span{color:var(--blue);display:block}.hero-intro{font-size:clamp(17px,2vw,25px);max-width:580px;line-height:1.45;margin:22px 0}.status{display:inline-flex;align-items:center;gap:8px;border:var(--border);background:var(--lime);padding:7px 12px;box-shadow:3px 3px var(--ink)}.status:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink)}.action{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:var(--border);background:var(--lime);font-weight:900;padding:13px 18px;box-shadow:3px 3px var(--ink);transition:transform .16s,box-shadow .16s;min-height:44px}.action:hover{transform:translate(-2px,-2px);box-shadow:5px 5px var(--ink)}.action.alt{background:var(--paper)}.action.dark{background:var(--ink);color:white;box-shadow:none}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.desk{position:relative;background:var(--blue);border:var(--border);box-shadow:var(--shadow);min-height:400px;padding:52px 15px 18px;display:grid;align-content:center;justify-items:stretch;isolation:isolate;background-image:linear-gradient(#ffffff23 1px,transparent 1px),linear-gradient(90deg,#ffffff23 1px,transparent 1px);background-size:26px 26px}.deskbar{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;padding:10px;background:var(--ink);color:white}.deskbar span{font-size:14px;letter-spacing:3px}.filegrid{display:grid;grid-template-columns:1fr 1fr;gap:13px;z-index:2}.file{border:var(--border);background:var(--paper);padding:14px 8px 9px;display:grid;justify-items:center;gap:8px;box-shadow:3px 3px var(--ink);min-height:115px;font-size:12px;font-weight:900;transition:transform .2s}.file:nth-child(2){background:var(--purple);transform:rotate(3deg)}.file:nth-child(3){background:var(--lime);transform:rotate(-3deg)}.file:nth-child(4){background:var(--red)}.file:hover{transform:translateY(-6px) rotate(0)}.file-icon{font-size:35px;line-height:1}.desk-note{color:white;text-align:center;margin-top:24px}.secret{position:absolute;right:10px;bottom:8px;color:var(--lime);background:none;border:0;font-size:26px;animation:spin 11s linear infinite;z-index:3}@keyframes spin{to{rotate:360deg}}.secret:hover{color:white}.marquee{background:var(--lime);border-bottom:var(--border);overflow:hidden;white-space:nowrap;font-size:clamp(18px,3vw,34px);font-weight:900;letter-spacing:-.05em;padding:10px 0}.track{display:inline-flex;min-width:max-content;animation:marquee 25s linear infinite}.track span{padding-right:28px}@keyframes marquee{to{transform:translateX(-50%)}}.section{padding:66px 4%;border-bottom:var(--border)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:28px}.section-head .mono{margin-bottom:10px}.hint{max-width:230px;line-height:1.5;font-size:13px}.about{background:var(--purple);display:grid;grid-template-columns:1fr 1.3fr;gap:30px}.about p{font-size:clamp(18px,2.4vw,30px)}.about p+p{margin-top:16px}.project-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.project-tile{min-width:0;perspective:1200px;height:370px}.flip-inner{position:relative;height:100%;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.2,.8,.2,1)}.project-tile.is-flipped .flip-inner{transform:rotateY(180deg)}.face{position:absolute;inset:0;padding:14px;border:var(--border);box-shadow:4px 4px var(--ink);backface-visibility:hidden;display:flex;flex-direction:column;gap:12px;overflow:hidden}.front{background:var(--purple)}.project-tile:nth-child(2) .front{background:var(--lime)}.project-tile:nth-child(3) .front{background:var(--red)}.project-tile:nth-child(4) .front{background:var(--blue);color:white}.art{flex:1;display:grid;place-items:center;min-height:120px;overflow:hidden}.poster{font-size:clamp(22px,2.8vw,42px);letter-spacing:-.065em;font-weight:900;line-height:.95;background:var(--ink);color:white;padding:14px;transform:rotate(-7deg)}.poster span{color:var(--lime)}.globe{width:135px;height:135px;border:2px solid;border-radius:50%;display:grid;place-items:center;background:repeating-linear-gradient(0deg,transparent 0 20px,var(--ink) 20px 22px);position:relative}.globe:before{content:"";position:absolute;inset:-2px 24%;border:2px solid;border-radius:50%}.globe b{z-index:1;background:var(--ink);color:var(--lime);padding:8px;text-align:center;transform:rotate(-10deg);font-size:17px}.sdg{width:145px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--lime) 0 45deg,var(--blue) 45deg 90deg,var(--paper) 90deg 135deg,var(--ink) 135deg 180deg,var(--purple) 180deg 225deg,var(--lime) 225deg 270deg,var(--blue) 270deg 315deg,var(--paper) 315deg 360deg)}.sdg b{display:grid;place-items:center;width:90px;aspect-ratio:1;background:var(--red);border-radius:50%;font-size:28px}.letters{font:italic 115px/.85 Georgia,serif;letter-spacing:-.15em;position:relative;padding-right:15px}.letters:after{content:"";position:absolute;right:0;top:0;width:53px;aspect-ratio:1;border:4px solid var(--lime);border-radius:50%;box-shadow:19px 19px 0 -21px var(--lime)}.face h3{font-size:clamp(21px,2.2vw,31px);letter-spacing:-.06em;line-height:1}.flip-btn{margin-top:auto;border:var(--border);background:var(--paper);padding:10px;font-weight:900;text-align:left;color:var(--ink);display:flex;justify-content:space-between;align-items:center}.back{transform:rotateY(180deg);background:var(--paper);overflow:auto}.back p{font-size:13px;line-height:1.48}.back h3{font-size:24px}.back .flip-btn{flex-shrink:0}.skills{background:var(--lime)}.skill-list{display:flex;flex-wrap:wrap;gap:12px}.skill-list span{border:var(--border);padding:13px 17px;font-size:18px;font-weight:900;background:var(--paper);box-shadow:3px 3px var(--ink);transition:transform .2s}.skill-list span:hover{transform:rotate(-4deg) translateY(-3px);background:var(--ink);color:var(--lime)}.footer{background:var(--ink);color:var(--paper);padding:60px 4% 26px}.footer h2{color:var(--lime);margin:14px 0}.footer p{margin-bottom:18px}.footer-email{display:inline-block;font-size:clamp(17px,3vw,32px);overflow-wrap:anywhere;color:var(--lime);border-bottom:1px solid;margin-bottom:24px}.footer .action{border-color:var(--paper);color:var(--ink);box-shadow:3px 3px white}.footer-bottom{border-top:1px solid #ffffff44;margin-top:40px;padding-top:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}.windows{position:fixed;inset:0;z-index:60;pointer-events:none}.window{pointer-events:auto;position:absolute;top:15%;left:50%;width:min(480px,calc(100vw - 28px));max-height:80vh;background:var(--paper);border:var(--border);box-shadow:8px 8px var(--ink);display:flex;flex-direction:column;overflow:hidden}.window-title{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 10px;background:var(--ink);color:white;cursor:grab;touch-action:none;user-select:none}.window-title:active{cursor:grabbing}.window-title button{border:1px solid white;background:var(--red);color:var(--ink);width:32px;height:32px;font-weight:900;font-size:22px}.window-content{padding:24px;overflow:auto;min-height:100px}.window-content h3{font-size:32px;letter-spacing:-.06em;margin-bottom:12px}.window-content p+p{margin-top:12px}.window-content .action{margin-top:16px}.window-content .project-link{display:block;width:100%;text-align:left;border:var(--border);background:white;padding:13px;margin-top:8px;font-weight:900}.window-content .project-link:hover{background:var(--lime)}.cursor{position:fixed;pointer-events:none;z-index:200;width:33px;height:33px;border:2px solid var(--blue);border-radius:50%;transform:translate(-50%,-50%);display:none;mix-blend-mode:difference}.cursor.hot{background:#d8ff3266;scale:1.25;border-color:var(--lime)}.drag-tip{font-size:11px;margin-top:15px;color:#555}.pro-only{display:none}.professional{--paper:#fff;--ink:#20252b;--blue:#233f69;--lime:#e8edf3;--purple:#edf1f6;--red:#d7e1ec;--border:1px solid #d4dce5;--shadow:none}.professional .creative-only,.professional .desk,.professional .cursor,.professional .secret,.professional .marquee{display:none!important}.professional .pro-only{display:block}.professional .hero-grid{display:block}.professional .hero{padding-top:68px;padding-bottom:68px}.professional .hero h1{font-size:clamp(58px,10vw,118px);letter-spacing:-.065em;line-height:.94}.professional .hero h1 span{display:inline}.professional .status,.professional .action,.professional .face,.professional .skill-list span{box-shadow:none}.professional .about,.professional .skills{background:#f4f6f8}.professional .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.professional .project-tile{height:auto;perspective:none}.professional .flip-inner{transform:none!important;display:block}.professional .face{position:relative;transform:none;backface-visibility:visible;background:white!important;color:var(--ink)!important}.professional .front{display:none}.professional .back .flip-btn{display:none}.professional .back p{font-size:15px}.professional .footer{background:#20252b}.professional .footer h2,.professional .footer-email{color:white}.professional .footer .action{color:#20252b;box-shadow:none}.professional .skill-list span:hover{transform:none}.professional .section{padding-block:50px}
+@media(max-width:980px){.hero-grid{grid-template-columns:1fr 1fr}.hero h1{font-size:clamp(75px,13.5vw,150px)}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-tile{height:355px}.nav{gap:12px}.desk{min-height:360px}}
+@media(max-width:650px){.topbar{position:relative;flex-wrap:wrap}.nav{order:3;width:100%;justify-content:space-between;border-top:var(--border);padding-top:9px}.mode button{padding:8px;font-size:10px}.hero-grid,.about{grid-template-columns:1fr}.hero h1{font-size:clamp(83px,20vw,135px);margin:26px 0}.hero{padding-top:23px}.desk{min-height:315px}.section{padding:44px 4%}.section-head{display:block}.hint{margin-top:12px}.project-grid,.professional .project-grid{grid-template-columns:1fr}.project-tile{height:350px}.window{top:8%;width:calc(100vw - 24px)}.about{gap:20px}.footer{padding-top:42px}.skill-list span{font-size:15px;padding:10px}.professional .hero{padding-block:40px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(pointer:fine){body:not(.professional) .cursor.visible{display:block}}
+/* Language controls and right-to-left layout */
+.header-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.language{display:flex;align-items:center;gap:2px;border:var(--border);padding:3px;background:white;direction:ltr}
+.language button{background:transparent;border:0;padding:8px 10px;font-weight:900;font-size:12px;min-height:32px}
+.language button[aria-pressed=true]{background:var(--blue);color:white}
+[dir=rtl] body{font-family:Tahoma,Arial,sans-serif}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .mono,[dir=rtl] .poster,[dir=rtl] .marquee{letter-spacing:0}
+[dir=rtl] .mono{font-family:Tahoma,Arial,sans-serif}
+[dir=rtl] .brand,[dir=rtl] .footer-email,[dir=rtl] .letters{direction:ltr;unicode-bidi:isolate}
+[dir=rtl] .hero h1{font-size:clamp(68px,10.2vw,150px);line-height:1.03}
+[dir=rtl] .professional .hero h1{font-size:clamp(50px,8vw,108px);line-height:1.15}
+[dir=rtl] h2{font-size:clamp(36px,5.8vw,76px);line-height:1.18}
+[dir=rtl] .face h3{line-height:1.35;font-size:clamp(19px,2vw,28px)}
+[dir=rtl] .poster{line-height:1.12}
+[dir=rtl] .back p{font-size:14px;line-height:1.65}
+[dir=rtl] .flip-btn,[dir=rtl] .project-link{text-align:right}
+[dir=rtl] .track{animation-direction:reverse;direction:ltr}
+[dir=rtl] .track span{direction:rtl}
+[dir=rtl] .hero-grid>*{min-width:0}
+@media(max-width:800px){.topbar{flex-wrap:wrap}.header-controls{margin-inline-start:auto}}
+@media(max-width:650px){.header-controls{width:100%;margin:0;justify-content:space-between}.language button{padding:7px 9px}[dir=rtl] .hero h1{font-size:clamp(68px,15vw,100px)}}
+
+/* Stable flip panels: only the active side is rendered, including Safari. */
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px}
+.project-tile{height:auto;perspective:none}
+.project-tile .flip-inner,.project-tile.is-flipped .flip-inner{height:auto;transform:none;transform-style:flat}
+.project-tile .face{position:relative;inset:auto;transform:none;backface-visibility:visible;-webkit-backface-visibility:visible;overflow:visible}
+.project-tile .front{min-height:340px}
+.project-tile .front .art{min-height:185px}
+.project-tile .back{display:none;gap:14px;padding:22px;background:var(--paper)}
+.project-tile.is-flipped .front{display:none}
+.project-tile.is-flipped .back{display:flex;animation:reveal-card .32s ease-out}
+.project-tile .back p{font-size:15px;line-height:1.65}
+.project-tile .back h3{font-size:clamp(26px,3.7vw,40px);line-height:1.15}
+.case-study{display:grid;gap:13px;border-block:1px solid currentColor;padding-block:14px;margin-block:2px}
+.case-study h4{font:900 11px/1.5 monospace;letter-spacing:.09em;margin:0 0 5px}
+.case-study p{margin:0;font-size:15px;line-height:1.65}
+.window-content .case-study{margin-top:15px}
+.professional .project-tile .front{display:none!important}
+.professional .project-tile .back{display:flex!important;animation:none}
+.professional .project-tile .back .flip-btn{display:none}
+.professional .project-tile .face{box-shadow:none}
+.about p{font-size:clamp(17px,2.05vw,25px)}
+[dir=rtl] .case-study h4{font-family:Tahoma,Arial,sans-serif;letter-spacing:0}
+[dir=rtl] .project-tile .back h3{line-height:1.4;font-size:clamp(23px,3vw,34px)}
+[dir=rtl] .project-tile .back p{font-size:15px;line-height:1.85}
+[dir=rtl] .globe b{line-height:1.25;font-size:16px}
+@keyframes reveal-card{from{opacity:.25;transform:perspective(800px) rotateY(-55deg)}to{opacity:1;transform:perspective(800px) rotateY(0)}}
+@media(max-width:650px){.project-grid,.professional .project-grid{grid-template-columns:1fr;gap:18px}.project-tile .front{min-height:320px}.project-tile .back{padding:18px}}
+@media(prefers-reduced-motion:reduce){.project-tile.is-flipped .back{animation:none!important}}
+.file[href]{align-content:center;text-align:center;color:var(--ink)}
+
+.cv-viewer{width:min(980px,calc(100vw - 26px));max-width:none;max-height:94dvh;border:2px solid var(--ink);padding:0;background:var(--paper);color:var(--ink);box-shadow:8px 8px 0 var(--ink);overflow:auto}
+.cv-viewer::backdrop{background:#171717b3}
+.cv-head{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--ink);color:white;padding:12px 18px;position:sticky;top:0;z-index:1}
+.cv-head h2{font-size:clamp(19px,3vw,30px);line-height:1.2;letter-spacing:0}
+.cv-head button{background:var(--red);color:var(--ink);border:1px solid white;font-weight:900;font-size:26px;min-width:38px;height:38px}
+.cv-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:12px 18px;border-bottom:var(--border)}
+.cv-tools .action{padding:9px 13px}
+.cv-alternate{font-size:12px;font-weight:800;text-decoration:underline}
+#cv-frame{width:100%;height:clamp(250px,70vh,750px);display:block;border:0;background:#dedede}
+@media(max-width:650px){.cv-tools{padding:10px}.cv-head{padding:10px}.cv-tools .action{font-size:12px}.cv-alternate{font-size:11px}#cv-frame{height:65vh}}
+
+/* Studio type system — geometric Latin, expressive Arabic headlines. */
+:root{--font-latin:"Space Grotesk",Arial,Helvetica,sans-serif;--font-arabic:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;--font-arabic-display:"Changa",Tahoma,Arial,sans-serif}
+body{font-family:var(--font-latin)}
+h1,h2,h3,.brand,.poster,.globe b,.sdg b,.marquee,.window-title,.action,.file,.flip-btn,.nav,.mode button{font-family:var(--font-latin)}
+.hero h1{font-weight:700;letter-spacing:-.10em;line-height:.82}
+h2{font-weight:700;letter-spacing:-.075em}
+.face h3{font-weight:700;letter-spacing:-.05em}
+.poster{font-weight:700}
+[dir=rtl] body,[dir=rtl] .mono,[dir=rtl] .case-study h4{font-family:var(--font-arabic)}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .poster,[dir=rtl] .globe b,[dir=rtl] .marquee{font-family:var(--font-arabic-display);letter-spacing:0;font-weight:800}
+[dir=rtl] .nav,[dir=rtl] .mode button,[dir=rtl] .file,[dir=rtl] .action,[dir=rtl] .flip-btn,[dir=rtl] .window-title,[dir=rtl] .skill-list,[dir=rtl] .cv-alternate{font-family:var(--font-arabic)}
+[dir=rtl] .hero h1{line-height:1.08}
+[dir=rtl] .face h3{line-height:1.4}
+[dir=rtl] .about p{line-height:1.9}
+[dir=rtl] .brand,[dir=rtl] .footer-email{font-family:var(--font-latin)}
+#lang-en{font-family:var(--font-latin)}
+#lang-ar{font-family:var(--font-arabic);font-weight:700}
+@media(max-width:650px){.hero h1{letter-spacing:-.09em}[dir=rtl] .hero h1{letter-spacing:0}}
+</style>
+</head>
+<body>
+<nav class="topbar" aria-label="Main navigation">
+<a class="brand" href="#home"><i>✳</i> JOUD STUDIO™</a>
+<div class="nav"><a href="#about">ABOUT</a><a href="#work">WORK</a><a href="#skills">SKILLS</a><a href="#contact">CONTACT</a></div>
+<div class="header-controls"><div class="mode" role="group" aria-label="Portfolio display mode"><button id="creative" aria-pressed="true">CREATIVE</button><button id="professional" aria-pressed="false">PROFESSIONAL</button></div><div class="language" role="group" aria-label="Language"><button id="lang-en" type="button" lang="en" aria-pressed="true">EN</button><button id="lang-ar" type="button" lang="ar" aria-pressed="false">العربي</button></div></div>
+</nav>
+<header id="home" class="hero">
+<div class="wrap hero-grid"><div>
+<span class="status mono">Available for CO-OP 2027</span>
+<h1 class="creative-only">JOUD <span>STUDIO.</span></h1>
+<h1 class="pro-only">Joud <span>Alghamdi.</span></h1>
+<p class="hero-intro">Exploring the intersection of language, creativity, communication and ideas.</p>
+<div class="hero-actions"><a class="action" href="#work">EXPLORE THE WORK ↘</a></div>
+</div>
+<div class="desk creative-only" aria-label="Interactive studio desktop">
+<div class="deskbar"><b class="mono">JOUD / WORKSPACE</b><span aria-hidden="true">● ● ●</span></div>
+<div class="filegrid">
+<button class="file" data-window="about"><span class="file-icon" aria-hidden="true">☺</span>ABOUT ME</button>
+<button class="file" data-window="work"><span class="file-icon" aria-hidden="true">▰</span>PROJECT ARCHIVE</button>
+<button class="file" type="button" data-open-cv><span class="file-icon" aria-hidden="true">▤</span>MY CV</button>
+<button class="file" data-window="skills"><span class="file-icon" aria-hidden="true">✷</span>SKILLS</button>
+</div>
+<p class="desk-note mono">Open a file. Move a window. Explore.</p>
+<button class="secret" data-window="secret" aria-label="Discover a hidden message">✳</button>
+</div></div>
+</header>
+<div class="marquee creative-only" aria-hidden="true"><div class="track"><span>LANGUAGE ✳ CREATIVITY ✳ COMMUNICATION ✳ THINK DIFFERENTLY ✳</span><span>LANGUAGE ✳ CREATIVITY ✳ COMMUNICATION ✳ THINK DIFFERENTLY ✳</span></div></div>
+<section id="about" class="section about"><div><h2>WHO AM I?</h2></div><div id="about-copy"><p>I'm Joud, a final-year Applied Linguistics student at Princess Nourah University. I'm curious about how people communicate, share ideas and work together.</p><p>I enjoy exploring new ideas, trying different approaches and finding creative ways to make information clear and engaging.</p><p>Through my university projects, I've developed my skills in research, writing, presenting ideas and working with a team. I enjoy taking on different tasks and learning from the people around me.</p><p>I'm looking for a cooperative training opportunity where I can keep learning, gain practical experience and contribute to a professional team.</p></div></section>
+<section id="work" class="section"><div class="section-head"><div><h2>SELECTED WORK.</h2></div><p class="hint creative-only">Flip a project card to discover its story and the skills behind it.</p></div><div id="project-grid" class="project-grid"></div></section>
+<section id="skills" class="section skills"><div class="section-head"><h2>WHAT I BRING.</h2></div><div class="skill-list" id="skill-list"><span>Communication</span><span>Academic Research</span><span>Content Writing</span><span>Linguistic Analysis</span><span>Presentations</span><span>Creative Thinking</span><span>Cross-Cultural Communication</span><span>Team Collaboration</span></div></section>
+<footer id="contact" class="footer"><span class="mono">Available for CO-OP 2027</span><h2>LET'S<br>CONNECT.</h2><p>Good ideas start with a conversation.</p><a class="footer-email" href="mailto:joudy4450pnu@gmail.com">joudy4450pnu@gmail.com ↗</a><div class="hero-actions"><button class="action" type="button" data-open-cv>VIEW MY CV ↗</button></div><div class="footer-bottom mono"><span>Riyadh, Saudi Arabia</span><span>© 2026 JOUD STUDIO — DESIGNED WITH PURPOSE.</span></div></footer>
+<dialog id="cv-viewer" class="cv-viewer" aria-labelledby="cv-heading">
+<header class="cv-head"><h2 id="cv-heading">Curriculum Vitae</h2><button type="button" id="close-cv" aria-label="Close PDF">×</button></header>
+<div class="cv-tools"><a class="action" href="https://judy44500pnu-svg.github.io/joud-studio/JoudAlghamdiCv.pdf" download="JoudAlghamdiCv.pdf">DOWNLOAD PDF ↓</a><a class="cv-alternate" href="https://judy44500pnu-svg.github.io/joud-studio/JoudAlghamdiCv.pdf" target="_blank" rel="noopener noreferrer">OPEN PDF IN NEW TAB ↗</a></div>
+<iframe id="cv-frame" title="CV PDF preview" allowfullscreen></iframe>
+</dialog>
+<div class="windows" id="windows" aria-label="Open studio windows"></div><div id="cursor" class="cursor" aria-hidden="true"></div>
+<script>
+const projects=[
+{category:"LINGUISTIC AWARENESS CAMPAIGN",title:"Mind Your Language",description:"An academic awareness campaign exploring how language can reinforce mental health stigma, with a focus on labeling, negative connotations and the importance of responsible communication.",skills:"Linguistic analysis, awareness campaigns, presentation design and teamwork.",art:'<div class="poster">MIND<br>YOUR<br><span>LANGUAGE.</span></div>'},
+{category:"ENVIRONMENTAL AWARENESS",title:"Every Life Matters",description:"An academic awareness project exploring animals, environmental responsibility and the role of communication in encouraging awareness.",skills:"Awareness communication, creative presentation and collaboration.",art:'<div class="globe"><b>EVERY LIFE<br>MATTERS.</b></div>'},
+{category:"SUSTAINABLE DEVELOPMENT",title:"SDG Project",description:"An academic project exploring the United Nations Sustainable Development Goals and the importance of sustainability.",skills:"Research, sustainability awareness and academic communication.",art:'<div class="sdg"><b>SDG</b></div>'},
+{category:"ACADEMIC RESEARCH",title:"Research & Language",description:"A collection of academic work exploring applied linguistics, language analysis and research methods.",skills:"Academic research, critical thinking, linguistic analysis and academic writing.",art:'<div class="letters">Aa</div>'}
+];
+const projectDetails=[{"focus": "The campaign looked at everyday labels such as “crazy” and “psycho,” and how negative connotations can make mental health struggles seem like personal flaws. It connected linguistic analysis with a practical awareness message: rethink the words, break the stigma.", "approach": "My part in the group project was developing the presentation, organizing the team’s summaries and bringing the issue, examples, linguistic analysis and proposed strategy together into a clear visual narrative.", "why": "The project shows how thoughtful word choices and accessible communication can encourage understanding and respect."}, {"focus": "The project explored the relationship between animals, their habitats and environmental responsibility. Its central message was that every life matters, and that awareness of the environment can begin with everyday choices and attitudes toward living things.", "approach": "The emphasis was on making an environmental message approachable for a university audience: organizing ideas around a clear theme and communicating why caring about animals and their surroundings matters.", "why": "This project connects communication with social responsibility and demonstrates the value of presenting an awareness topic in an engaging, accessible way."}, {"focus": "This academic project introduced the United Nations Sustainable Development Goals as a framework for understanding shared social and environmental challenges. It explored why sustainability matters and how the goals connect local decisions with wider development priorities.", "approach": "The focus was on understanding the purpose of the goals, organizing relevant information and explaining sustainability in language that is accessible beyond the academic context.", "why": "The project highlights how research and clear communication can make large, complex issues easier to understand."}, {"focus": "This collection brings together coursework in research methods, language analysis and applied linguistics. It examines how language can be studied in context, how research questions shape an investigation, and why evidence matters when interpreting linguistic phenomena.", "approach": "The academic focus includes identifying a research problem, evaluating and organizing information from sources, connecting concepts to examples and presenting findings or reflections in a clear structure.", "why": "These skills are transferable to professional work that requires research, critical thinking, writing and communicating information accurately."}];
+function caseStudy(i){const d=projectDetails[i];return '<div class="case-study"><div><h4>PROJECT FOCUS</h4><p>'+d.focus+'</p></div><div><h4>APPROACH</h4><p>'+d.approach+'</p></div><div><h4>WHY IT MATTERS</h4><p>'+d.why+'</p></div></div>';}
+const grid=document.getElementById('project-grid');
+for(const [i,p] of projects.entries()){
+const tile=document.createElement('article');tile.className='project-tile';
+tile.innerHTML='<div class="flip-inner"><div class="face front"><div class="mono">'+p.category+'</div><div class="art" aria-hidden="true">'+p.art+'</div><h3>'+p.title+'</h3><button class="flip-btn flip-open" aria-expanded="false">FLIP FOR DETAILS <span aria-hidden="true">⟳</span></button></div><div class="face back" inert><div class="mono">'+p.category+'</div><h3>'+p.title+'</h3><p>'+p.description+'</p>'+caseStudy(i)+'<div class="mono">Areas explored</div><p>'+p.skills+'</p><button class="flip-btn flip-close">FLIP BACK <span aria-hidden="true">⟳</span></button></div></div>';
+const front=tile.querySelector('.front'),back=tile.querySelector('.back'),open=tile.querySelector('.flip-open'),close=tile.querySelector('.flip-close');
+function flip(on){tile.classList.toggle('is-flipped',on);front.inert=on;back.inert=!on;open.setAttribute('aria-expanded',String(on));(on?close:open).focus({preventScroll:true})}
+open.onclick=()=>flip(true);close.onclick=()=>flip(false);grid.append(tile)
+}
+const winContainer=document.getElementById('windows');let z=60,n=0;
+const about=document.getElementById('about-copy').innerHTML;
+const skillTexts=Array.from(document.querySelectorAll('#skill-list span'),x=>x.textContent);
+const content={
+about:{title:'ABOUT ME',html:'<h3>Meet Joud.</h3>'+about},
+work:{title:'PROJECT ARCHIVE',html:'<h3>Selected work.</h3>'+projects.map((p,i)=>'<button class="project-link" data-project="'+i+'">'+p.title+' ↗</button>').join('')},
+cv:{title:'MY CV',html:'<h3>Curriculum Vitae</h3><p>View my current CV as a PDF.</p><a class="action" href="https://judy44500pnu-svg.github.io/joud-studio/JoudAlghamdiCv.pdf">OPEN CV ↗</a>'},
+skills:{title:'SKILLS',html:'<h3>What I bring.</h3><p>'+skillTexts.join(' · ')+'</p>'},
+secret:{title:'SECRET FOUND!',html:'<h3>Nice find. ✳</h3><p>Good ideas start with a conversation.</p><p>Thank you for exploring Joud Studio.</p><a class="action" href="mailto:joudy4450pnu@gmail.com">SAY HELLO ↗</a>'}
+};
+function openWindow(key,trigger){
+const old=document.querySelector('.window[data-key="'+key+'"]');if(old){old.style.zIndex=++z;old.querySelector('button').focus();return}
+let data=content[key];if(key.startsWith('project-')){const p=projects[Number(key.split('-')[1])];if(!p)return;data={title:p.category,html:'<h3>'+p.title+'</h3><p>'+p.description+'</p>'+caseStudy(Number(key.split('-')[1]))+'<p class="mono" style="margin-top:18px">AREAS EXPLORED</p><p>'+p.skills+'</p>'}}
+if(!data)return;
+const w=document.createElement('div');w.className='window';w.dataset.key=key;w.setAttribute('role','dialog');w.setAttribute('aria-label',data.title);w.style.zIndex=++z;
+w.innerHTML='<div class="window-title"><b class="mono">'+data.title+'</b><button aria-label="Close window">×</button></div><div class="window-content">'+data.html+'<p class="drag-tip creative-only">Drag the title bar to move this window.</p></div>';
+winContainer.append(w);const bar=w.querySelector('.window-title'),close=w.querySelector('.window-title button');const offset=(n++%4)*20;
+w.style.left=Math.max(12,Math.min((innerWidth-w.offsetWidth)/2+offset,innerWidth-w.offsetWidth-12))+'px';w.style.top=Math.max(12,Math.min(innerHeight*.13+offset,innerHeight-w.offsetHeight-12))+'px';
+const dismiss=()=>{w.remove();if(trigger?.isConnected)trigger.focus({preventScroll:true})};close.onclick=dismiss;w.addEventListener('keydown',e=>{if(e.key==='Escape'){e.stopPropagation();dismiss()}});
+w.addEventListener('pointerdown',()=>w.style.zIndex=++z);bar.addEventListener('pointerdown',e=>{if(e.target.closest('button')||e.button!==0)return;const rect=w.getBoundingClientRect();const dx=e.clientX-rect.left,dy=e.clientY-rect.top;bar.setPointerCapture(e.pointerId);function move(m){w.style.left=Math.max(0,Math.min(m.clientX-dx,innerWidth-w.offsetWidth))+'px';w.style.top=Math.max(0,Math.min(m.clientY-dy,innerHeight-44))+'px'}function stop(){bar.removeEventListener('pointermove',move);bar.removeEventListener('pointerup',stop);bar.removeEventListener('pointercancel',stop)}bar.addEventListener('pointermove',move);bar.addEventListener('pointerup',stop);bar.addEventListener('pointercancel',stop)});
+w.querySelectorAll('[data-project]').forEach(b=>b.onclick=()=>openWindow('project-'+b.dataset.project,b));close.focus({preventScroll:true});
+}
+document.querySelectorAll('[data-window]').forEach(b=>b.onclick=()=>openWindow(b.dataset.window,b));
+
+function setMode(pro){document.body.classList.toggle('professional',pro);document.getElementById('professional').setAttribute('aria-pressed',String(pro));document.getElementById('creative').setAttribute('aria-pressed',String(!pro));document.querySelectorAll('.project-tile').forEach(tile=>{tile.classList.remove('is-flipped');tile.querySelector('.front').inert=pro;tile.querySelector('.back').inert=!pro;tile.querySelector('.flip-open').setAttribute('aria-expanded','false')});winContainer.replaceChildren();try{localStorage.setItem('joud-mode',pro?'professional':'creative')}catch{}}
+document.getElementById('professional').onclick=()=>setMode(true);document.getElementById('creative').onclick=()=>setMode(false);try{if(localStorage.getItem('joud-mode')==='professional')setMode(true)}catch{}
+addEventListener('resize',()=>{document.querySelectorAll('.window').forEach(w=>{const r=w.getBoundingClientRect();w.style.left=Math.max(0,Math.min(r.left,innerWidth-r.width))+'px';w.style.top=Math.max(0,Math.min(r.top,innerHeight-44))+'px'})});
+
+const cvViewer=document.getElementById('cv-viewer');
+const cvFrame=document.getElementById('cv-frame');
+const cvUrl='https://judy44500pnu-svg.github.io/joud-studio/JoudAlghamdiCv.pdf';
+let cvTrigger=null;
+document.querySelectorAll('[data-open-cv]').forEach(button=>button.addEventListener('click',()=>{
+  cvTrigger=button;
+  if(!cvFrame.getAttribute('src'))cvFrame.src=cvUrl+'#view=FitH';
+  if(!cvViewer.open)cvViewer.showModal();
+}));
+document.getElementById('close-cv').addEventListener('click',()=>cvViewer.close());
+cvViewer.addEventListener('close',()=>{if(cvTrigger?.isConnected)cvTrigger.focus({preventScroll:true})});
+
+const cursor=document.getElementById('cursor');addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;cursor.classList.add('visible');cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';cursor.classList.toggle('hot',Boolean(e.target.closest('a,button')))});document.addEventListener('pointerleave',()=>cursor.classList.remove('visible'));
+</script>
+
+<script>
+/* Bilingual content — preserve original English and translate all interactive text. */
+const arabic = {
+  "ABOUT":"عنّي", "WORK":"مشاريعي", "SKILLS":"مهاراتي", "CONTACT":"تواصل",
+  "CREATIVE":"إبداعي", "PROFESSIONAL":"احترافي",
+  "Available for CO-OP 2027":"متاحة للتدريب التعاوني 2027",
+  "JOUD":"جود", "STUDIO.":"ستوديو.", "Joud":"جود", "Alghamdi.":"الغامدي.",
+  "Exploring the intersection of language, creativity, communication and ideas.":"أستكشف كيف تجتمع اللغة والإبداع والتواصل وتصير الأفكار تجارب لها معنى.",
+  "EXPLORE THE WORK ↘":"استكشف مشاريعي ↙",
+  "JOUD / WORKSPACE":"جود / مساحة العمل", "ABOUT ME":"عنّي", "PROJECT ARCHIVE":"أرشيف المشاريع", "MY CV":"سيرتي الذاتية",
+  "Open a file. Move a window. Explore.":"افتح ملف، حرّك النافذة، واستكشف.",
+  "LANGUAGE ✳ CREATIVITY ✳ COMMUNICATION ✳ THINK DIFFERENTLY ✳":"لغة ✳ إبداع ✳ تواصل ✳ فكّر بطريقة مختلفة ✳",
+  "WHO AM I?":"مين أنا؟",
+  "I'm Joud, a final-year Applied Linguistics student at Princess Nourah University. I'm curious about how people communicate, share ideas and work together.":"أنا جود، طالبة سنة أخيرة بتخصص اللغويات التطبيقية في جامعة الأميرة نورة. أحب أفهم كيف الناس يتواصلون ويتبادلون الأفكار ويشتغلون مع بعض.",
+  "I enjoy exploring new ideas, trying different approaches and finding creative ways to make information clear and engaging.":"أحب أستكشف أفكار جديدة وأجرب طرق مختلفة، وأفكر كيف أقدر أوصل المعلومة بطريقة بسيطة وجاذبة.",
+  "SELECTED WORK.":"من مشاريعي.", "Flip a project card to discover its story and the skills behind it.":"اقلب بطاقة المشروع عشان تعرف قصته والمهارات اللي استخدمتها فيه.",
+  "WHAT I BRING.":"وش أقدر أقدم؟",
+  "Communication":"التواصل", "Academic Research":"البحث الأكاديمي", "Content Writing":"كتابة المحتوى", "Linguistic Analysis":"التحليل اللغوي", "Presentations":"إعداد العروض", "Creative Thinking":"التفكير الإبداعي", "Cross-Cultural Communication":"التواصل بين الثقافات", "Team Collaboration":"العمل مع الفريق",
+  "LET'S":"خلّنا", "CONNECT.":"نتواصل.", "Good ideas start with a conversation.":"الأفكار الحلوة تبدأ بكلام.", "VIEW MY CV ↗":"شوف سيرتي الذاتية ↖",
+  "Riyadh, Saudi Arabia":"الرياض، السعودية", "© 2026 JOUD STUDIO — DESIGNED WITH PURPOSE.":"© 2026 جود ستوديو — كل تفصيلة لها هدف.",
+  "LINGUISTIC AWARENESS CAMPAIGN":"حملة توعوية لغوية", "Mind Your Language":"انتبه لكلامك",
+  "An academic awareness campaign exploring how language can reinforce mental health stigma, with a focus on labeling, negative connotations and the importance of responsible communication.":"حملة توعوية جامعية عن كيف ممكن اللغة تزيد الوصمة المرتبطة بالصحة النفسية، وتركّز على التصنيفات والكلمات اللي تحمل معاني سلبية وأهمية التواصل بمسؤولية.",
+  "Linguistic analysis, awareness campaigns, presentation design and teamwork.":"التحليل اللغوي، الحملات التوعوية، تصميم العروض والعمل الجماعي.",
+  "ENVIRONMENTAL AWARENESS":"التوعية البيئية", "Every Life Matters":"كل حياة لها قيمة",
+  "An academic awareness project exploring animals, environmental responsibility and the role of communication in encouraging awareness.":"مشروع توعوي جامعي عن الحيوانات والمسؤولية تجاه البيئة، وكيف يقدر التواصل يرفع الوعي.",
+  "Awareness communication, creative presentation and collaboration.":"التواصل التوعوي، العرض الإبداعي والتعاون.",
+  "SUSTAINABLE DEVELOPMENT":"التنمية المستدامة", "SDG Project":"مشروع أهداف التنمية المستدامة",
+  "An academic project exploring the United Nations Sustainable Development Goals and the importance of sustainability.":"مشروع جامعي عن أهداف التنمية المستدامة للأمم المتحدة وأهمية الاستدامة.",
+  "Research, sustainability awareness and academic communication.":"البحث، الوعي بالاستدامة والتواصل الأكاديمي.",
+  "ACADEMIC RESEARCH":"البحث الأكاديمي", "Research & Language":"البحث واللغة",
+  "A collection of academic work exploring applied linguistics, language analysis and research methods.":"مجموعة من أعمالي الجامعية في اللغويات التطبيقية وتحليل اللغة وطرق البحث.",
+  "Academic research, critical thinking, linguistic analysis and academic writing.":"البحث الأكاديمي، التفكير النقدي، التحليل اللغوي والكتابة الأكاديمية.",
+  "MIND":"انتبه", "YOUR":"لطريقة", "LANGUAGE.":"كلامك.", "EVERY LIFE":"كل حياة", "MATTERS.":"لها قيمة.",
+  "FLIP FOR DETAILS":"اقلب للتفاصيل", "FLIP BACK":"ارجع للواجهة", "Areas explored":"المهارات اللي استخدمتها", "AREAS EXPLORED":"المهارات اللي استخدمتها",
+  "Meet Joud.":"تعرّف عليّ.", "Selected work.":"من مشاريعي.", "Curriculum Vitae":"السيرة الذاتية", "View my current CV as a PDF.":"تقدر تطّلع على سيرتي الذاتية بصيغة PDF.", "OPEN CV ↗":"افتح السيرة الذاتية ↖",
+  "What I bring.":"وش أقدر أقدم؟", "SECRET FOUND!":"لقيت المفاجأة!", "Nice find. ✳":"لقيتها! ✳", "Thank you for exploring Joud Studio.":"شكرًا لأنك أخذت جولة في جود ستوديو.", "SAY HELLO ↗":"تواصل معي ↖", "Drag the title bar to move this window.":"اسحب شريط العنوان عشان تحرّك النافذة.",
+  "Main navigation":"القائمة الرئيسية", "Portfolio display mode":"طريقة عرض الموقع", "Language":"اللغة", "Interactive studio desktop":"مساحة الاستوديو التفاعلية", "Discover a hidden message":"اكتشف رسالة مخفية", "Open studio windows":"نوافذ الاستوديو المفتوحة", "Close window":"إغلاق النافذة"
+};
+Object.assign(arabic,{"DOWNLOAD PDF ↓":"تحميل PDF ↓","OPEN PDF IN NEW TAB ↗":"فتح PDF بنافذة جديدة ↖","Close PDF":"إغلاق ملف PDF","CV PDF preview":"معاينة السيرة الذاتية","Curriculum Vitae":"السيرة الذاتية"});
+Object.assign(arabic,{"PROJECT FOCUS": "فكرة المشروع", "APPROACH": "طريقة العمل", "WHY IT MATTERS": "أهمية المشروع", "Through my university projects, I've developed my skills in research, writing, presenting ideas and working with a team. I enjoy taking on different tasks and learning from the people around me.": "من خلال مشاريعي الجامعية، طورت مهاراتي بالبحث والكتابة وعرض الأفكار والعمل مع الفريق. أحب أجرب مهام مختلفة وأتعلم من اللي حولي.", "I'm looking for a cooperative training opportunity where I can keep learning, gain practical experience and contribute to a professional team.": "حاليًا أدور على فرصة تدريب تعاوني أتعلم فيها أكثر، وأكتسب خبرة حقيقية وأساهم مع فريق عمل احترافي.", "The campaign looked at everyday labels such as “crazy” and “psycho,” and how negative connotations can make mental health struggles seem like personal flaws. It connected linguistic analysis with a practical awareness message: rethink the words, break the stigma.": "ركّزت الحملة على كلمات وتصنيفات نستخدمها يوميًا، مثل crazy وpsycho، وكيف معانيها السلبية ممكن تخلي معاناة الصحة النفسية تنفهم كأنها عيب شخصي. ربطنا التحليل اللغوي برسالة توعوية: نعيد التفكير في كلامنا ونكسر الوصمة.", "My part in the group project was developing the presentation, organizing the team’s summaries and bringing the issue, examples, linguistic analysis and proposed strategy together into a clear visual narrative.": "كان دوري في المشروع الجماعي إعداد العرض، وترتيب ملخصات الفريق وجمع المشكلة والأمثلة والتحليل اللغوي وطريقة التغيير المقترحة في عرض واضح ومرتب.", "The project shows how thoughtful word choices and accessible communication can encourage understanding and respect.": "المشروع يوضح كيف اختيار الكلمات بعناية وتقديم الرسالة بشكل مفهوم ممكن يساعد على زيادة التفاهم والاحترام.", "The project explored the relationship between animals, their habitats and environmental responsibility. Its central message was that every life matters, and that awareness of the environment can begin with everyday choices and attitudes toward living things.": "استكشف المشروع العلاقة بين الحيوانات وبيئاتها ومسؤوليتنا تجاه البيئة. فكرته الأساسية إن كل حياة لها قيمة، وإن الوعي بالبيئة يبدأ من اختياراتنا اليومية وطريقة تعاملنا مع الكائنات الحية.", "The emphasis was on making an environmental message approachable for a university audience: organizing ideas around a clear theme and communicating why caring about animals and their surroundings matters.": "كان التركيز على تقديم فكرة بيئية بطريقة قريبة من طالبات الجامعة، عن طريق ترتيب الأفكار حول موضوع واضح وتوصيل أهمية الاهتمام بالحيوانات والبيئة اللي تعيش فيها.", "This project connects communication with social responsibility and demonstrates the value of presenting an awareness topic in an engaging, accessible way.": "المشروع يربط التواصل بالمسؤولية الاجتماعية، ويوضح قيمة تقديم المواضيع التوعوية بطريقة مفهومة وجاذبة.", "This academic project introduced the United Nations Sustainable Development Goals as a framework for understanding shared social and environmental challenges. It explored why sustainability matters and how the goals connect local decisions with wider development priorities.": "عرّفنا المشروع الجامعي بأهداف التنمية المستدامة للأمم المتحدة كإطار يساعدنا نفهم التحديات الاجتماعية والبيئية المشتركة. واستكشفنا ليه الاستدامة مهمة وكيف الأهداف تربط القرارات المحلية بأولويات التنمية بشكل أوسع.", "The focus was on understanding the purpose of the goals, organizing relevant information and explaining sustainability in language that is accessible beyond the academic context.": "كان التركيز على فهم الهدف من هالأهداف، وترتيب المعلومات المتعلقة فيها وشرح الاستدامة بلغة مفهومة حتى للي ما عندهم خلفية أكاديمية عنها.", "The project highlights how research and clear communication can make large, complex issues easier to understand.": "المشروع يوضح كيف البحث والتواصل الواضح يساعدون في تبسيط المواضيع الكبيرة والمعقدة.", "This collection brings together coursework in research methods, language analysis and applied linguistics. It examines how language can be studied in context, how research questions shape an investigation, and why evidence matters when interpreting linguistic phenomena.": "هذي مجموعة من أعمالي الجامعية في مناهج البحث وتحليل اللغة واللغويات التطبيقية. تتناول كيف ندرس اللغة في سياقها، وكيف أسئلة البحث توجّه الدراسة، وليه الأدلة مهمة عند تفسير الظواهر اللغوية.", "The academic focus includes identifying a research problem, evaluating and organizing information from sources, connecting concepts to examples and presenting findings or reflections in a clear structure.": "التركيز الأكاديمي يشمل تحديد مشكلة البحث، وتقييم وترتيب المعلومات من المصادر، وربط المفاهيم بالأمثلة وعرض النتائج أو التأملات بشكل واضح.", "These skills are transferable to professional work that requires research, critical thinking, writing and communicating information accurately.": "هالمهارات أقدر أستفيد منها في مجالات العمل اللي تحتاج بحث وتفكير نقدي وكتابة وتوصيل المعلومات بدقة."});
+for (const p of projects) arabic[p.title+" ↗"] = arabic[p.title]+" ↖";
+arabic[skillTexts.join(' · ')]=skillTexts.map(x=>arabic[x]).join(' · ');
+const sourceText=new WeakMap(),sourceLabels=new WeakMap();
+let currentLanguage='en';
+function translate(root=document.body){
+  const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+  let node;
+  while((node=walker.nextNode())){
+    if(node.parentElement?.closest('script,style,.language,.brand,.footer-email'))continue;
+    if(!sourceText.has(node))sourceText.set(node,node.nodeValue);
+    const original=sourceText.get(node), key=original.trim();
+    node.nodeValue=currentLanguage==='ar'&&Object.hasOwn(arabic,key)?original.replace(key,arabic[key]):original;
+  }
+  const labeled=Array.from(root.querySelectorAll('[aria-label]'));
+  if(root.hasAttribute?.('aria-label'))labeled.unshift(root);
+  for(const element of labeled){
+    if(!sourceLabels.has(element))sourceLabels.set(element,element.getAttribute('aria-label'));
+    const original=sourceLabels.get(element);
+    element.setAttribute('aria-label',currentLanguage==='ar'&&Object.hasOwn(arabic,original)?arabic[original]:original);
+  }
+}
+function setLanguage(lang){
+  currentLanguage=lang==='ar'?'ar':'en';
+  document.documentElement.lang=currentLanguage;
+  document.documentElement.dir=currentLanguage==='ar'?'rtl':'ltr';
+  document.title=currentLanguage==='ar'?'جود ستوديو — أعمالي':'JOUD STUDIO — Creative Portfolio';
+  document.getElementById('lang-en').setAttribute('aria-pressed',String(currentLanguage==='en'));
+  document.getElementById('lang-ar').setAttribute('aria-pressed',String(currentLanguage==='ar'));
+  translate();
+  try{localStorage.setItem('joud-language',currentLanguage)}catch{}
+}
+const originalOpenWindow=openWindow;
+openWindow=function(key,trigger){
+  originalOpenWindow(key,trigger);
+  const opened=Array.from(winContainer.children).find(el=>el.dataset.key===key);
+  if(opened)translate(opened);
+};
+document.getElementById('lang-en').onclick=()=>setLanguage('en');
+document.getElementById('lang-ar').onclick=()=>setLanguage('ar');
+try{setLanguage(localStorage.getItem('joud-language')||'en')}catch{setLanguage('en')}
+</script>
+
+</body>
+</html>
