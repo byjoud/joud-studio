@@ -4,113 +4,429 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JOUD STUDIO — Portfolio</title>
+<title>JOUD STUDIO — Creative Portfolio</title>
 
 <style>
+:root {
+    --cream: #F6F0E6;
+    --ink: #171717;
+    --blue: #2449FF;
+    --lime: #D8FF32;
+    --red: #FF4B35;
+    --purple: #A88BEE;
+}
+
 * {
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
+
 body {
     margin: 0;
-    background: #F6F0E6;
-    color: #171717;
-    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: Arial, Helvetica, sans-serif;
 }
+
+::selection {
+    background: var(--lime);
+    color: var(--ink);
+}
+
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 20px;
-    padding: 25px 5%;
+    padding: 24px 5%;
     border-bottom: 2px solid;
 }
+
 nav a {
-    color: inherit;
     text-decoration: none;
+    color: inherit;
+    font-size: 13px;
+    font-weight: 800;
     margin-right: 15px;
-    font-weight: bold;
 }
+
+nav a:hover {
+    color: var(--blue);
+}
+
 .hero {
-    padding: 70px 5%;
-    min-height: 80vh;
     position: relative;
     overflow: hidden;
+    padding: 65px 5%;
+    min-height: 80vh;
 }
+
+.label {
+    font-family: monospace;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
 h1 {
     font-size: clamp(65px, 17vw, 240px);
-    line-height: .82;
-    letter-spacing: -.07em;
-    margin: 45px 0;
+    line-height: .8;
+    letter-spacing: -.075em;
+    margin: 55px 0 35px;
 }
+
 .blue {
-    color: #2449FF;
+    color: var(--blue);
 }
-.tag {
+
+.sticker {
     display: inline-block;
-    background: #D8FF32;
+    padding: 15px 20px;
+    background: var(--lime);
     border: 2px solid;
-    padding: 15px 25px;
-    font-weight: bold;
+    font-weight: 900;
     transform: rotate(-5deg);
+    box-shadow: 5px 5px var(--ink);
 }
+
 .hero p {
-    font-size: 22px;
+    font-size: 23px;
+    line-height: 1.5;
     max-width: 550px;
+}
+
+.star {
+    position: absolute;
+    right: 7%;
+    top: 10%;
+    font-size: clamp(55px, 10vw, 130px);
+    color: var(--red);
+    animation: spin 18s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.marquee {
+    overflow: hidden;
+    background: var(--red);
+    border-block: 2px solid;
+    padding: 22px 0;
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: move 22s linear infinite;
+}
+
+.marquee-track span {
+    white-space: nowrap;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+@keyframes move {
+    to { transform: translateX(-50%); }
+}
+
+section {
+    padding: 90px 5%;
+}
+
+h2 {
+    font-size: clamp(40px, 8vw, 110px);
+    letter-spacing: -.065em;
+    line-height: .95;
+    margin: 20px 0 35px;
+}
+
+.about {
+    background: var(--blue);
+    color: white;
+}
+
+.about p {
+    max-width: 850px;
+    font-size: clamp(20px, 3vw, 32px);
     line-height: 1.5;
 }
-.strip {
-    background: #FF4B35;
-    padding: 25px;
-    text-align: center;
-    font-size: clamp(20px, 4vw, 40px);
-    font-weight: 900;
-    border-block: 2px solid;
-}
-section {
-    padding: 80px 5%;
-}
-h2 {
-    font-size: clamp(40px, 8vw, 100px);
-    letter-spacing: -.05em;
-    margin: 0 0 30px;
-}
-.about {
-    background: #2449FF;
-    color: white;
-}
-.about p {
-    font-size: 25px;
-    max-width: 800px;
-    line-height: 1.6;
-}
+
 .projects {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
 }
+
 .project {
-    border: 2px solid;
-    padding: 30px;
-    min-height: 240px;
-    transition: transform .3s, box-shadow .3s;
+    border: 2px solid var(--ink);
+    padding: 20px;
+    cursor: pointer;
+    color: var(--ink);
+    text-align: left;
+    font: inherit;
+    transition: transform .25s, box-shadow .25s;
 }
+
 .project:hover {
-    transform: translateY(-8px);
-    box-shadow: 8px 8px #171717;
+    transform: translate(-5px, -5px);
+    box-shadow: 8px 8px var(--ink);
 }
+
+.project:focus-visible {
+    outline: 4px solid var(--blue);
+    outline-offset: 5px;
+}
+
+.one { background: var(--purple); }
+.two { background: var(--lime); }
+.three { background: var(--red); }
+.four { background: var(--blue); color: white; }
+
+.art {
+    height: 290px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.poster {
+    background: var(--ink);
+    color: white;
+    padding: 25px;
+    font-size: clamp(25px, 4vw, 55px);
+    font-weight: 900;
+    line-height: .95;
+    transform: rotate(-8deg);
+    transition: transform .4s;
+}
+
+.poster span {
+    color: var(--lime);
+}
+
+.project:hover .poster {
+    transform: rotate(0) scale(1.05);
+}
+
+.globe {
+    width: 220px;
+    height: 220px;
+    position: relative;
+    border: 2px solid;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.globe::before {
+    content: "";
+    position: absolute;
+    inset: 0 25%;
+    border: 2px solid;
+    border-radius: 50%;
+}
+
+.globe::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    border-top: 2px solid;
+}
+
+.globe b {
+    background: var(--ink);
+    color: var(--lime);
+    padding: 12px;
+    text-align: center;
+    width: 115%;
+    font-size: 24px;
+    transform: rotate(-12deg);
+    z-index: 1;
+}
+
+.sdg {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: conic-gradient(
+        #D8FF32 0deg 45deg,
+        #2449FF 45deg 90deg,
+        #F6F0E6 90deg 135deg,
+        #171717 135deg 180deg,
+        #A88BEE 180deg 225deg,
+        #D8FF32 225deg 270deg,
+        #2449FF 270deg 315deg,
+        #F6F0E6 315deg 360deg
+    );
+    display: grid;
+    place-items: center;
+    transition: transform .6s;
+}
+
+.sdg b {
+    display: grid;
+    place-items: center;
+    width: 145px;
+    height: 145px;
+    background: var(--red);
+    border-radius: 50%;
+    font-size: 48px;
+}
+
+.project:hover .sdg {
+    transform: rotate(15deg);
+}
+
+.letters {
+    position: relative;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 150px;
+    letter-spacing: -15px;
+}
+
+.lens {
+    position: absolute;
+    right: -20px;
+    top: 10px;
+    width: 80px;
+    height: 80px;
+    border: 5px solid var(--lime);
+    border-radius: 50%;
+}
+
+.lens::after {
+    content: "";
+    position: absolute;
+    width: 55px;
+    height: 7px;
+    background: var(--lime);
+    transform: rotate(45deg);
+    top: 78px;
+    left: 52px;
+}
+
+.project-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid;
+    padding-top: 20px;
+}
+
 .project h3 {
-    font-size: 35px;
+    font-size: clamp(19px, 2.5vw, 34px);
+    margin: 0;
 }
-.one { background: #D8FF32; }
-.two { background: #FF4B35; }
-.three { background: #FFFFFF; }
+
+.arrow {
+    font-size: 32px;
+}
+
+dialog {
+    background: var(--cream);
+    color: var(--ink);
+    border: 2px solid;
+    padding: 35px;
+    width: min(700px, 90vw);
+    max-height: 85vh;
+    overflow: auto;
+    box-shadow: 10px 10px var(--blue);
+}
+
+dialog::backdrop {
+    background: rgba(0,0,0,.75);
+}
+
+.close {
+    float: right;
+    background: var(--ink);
+    color: white;
+    border: 0;
+    font-size: 25px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+dialog h3 {
+    font-size: clamp(30px, 5vw, 55px);
+    letter-spacing: -2px;
+}
+
+dialog p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.skills {
+    background: var(--lime);
+    border-block: 2px solid;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-list span {
+    border: 2px solid;
+    padding: 15px 20px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: .2s;
+}
+
+.skill-list span:hover {
+    background: var(--ink);
+    color: var(--lime);
+}
 
 footer {
-    background: #171717;
+    background: var(--ink);
     color: white;
-    padding: 50px 5%;
+    padding: 70px 5%;
+}
+
+footer h2 {
+    color: var(--lime);
+}
+
+@media (max-width: 650px) {
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .art {
+        height: 240px;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .star {
+        top: 100px;
+    }
+
+    section {
+        padding: 60px 5%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
 }
 </style>
 </head>
@@ -118,63 +434,174 @@ footer {
 <body>
 
 <nav>
-    <strong>JOUD® STUDIO</strong>
+    <strong>JOUD STUDIO™</strong>
     <div>
         <a href="#about">ABOUT</a>
         <a href="#work">WORK</a>
+        <a href="#skills">SKILLS</a>
         <a href="#contact">CONTACT</a>
     </div>
 </nav>
 
 <header class="hero">
-    <span class="tag">NOT YOUR AVERAGE PORTFOLIO</span>
+    <div class="label">INDEPENDENT CREATIVE PORTFOLIO / 2026</div>
+    <div class="star" aria-hidden="true">✳</div>
+
     <h1>JOUD<br><span class="blue">STUDIO.</span></h1>
+
+    <span class="sticker">NOT YOUR AVERAGE PORTFOLIO.</span>
+
     <p>Exploring the intersection of language, creativity, communication and ideas.</p>
 </header>
 
-<div class="strip">
-    THINK DIFFERENT. COMMUNICATE BETTER.
+<div class="marquee">
+    <div class="marquee-track">
+        <span>LANGUAGE ✳ CREATIVITY ✳ COMMUNICATION ✳ THINK DIFFERENTLY ✳ </span>
+        <span aria-hidden="true">LANGUAGE ✳ CREATIVITY ✳ COMMUNICATION ✳ THINK DIFFERENTLY ✳ </span>
+    </div>
 </div>
 
 <section class="about" id="about">
+    <div class="label">01 / THE PERSON BEHIND THE STUDIO</div>
     <h2>WHO AM I?</h2>
-    <p>
-        I'm Joud, an Applied Linguistics student
-        at Princess Nourah University with an
-        interest in communication, creativity,
-        research and strategic thinking.
-    </p>
+    <p>I'm Joud, an Applied Linguistics student at Princess Nourah University with a curiosity for ideas, communication and the way people connect.</p>
+    <p>I enjoy exploring how language, creativity and research can turn ideas into meaningful experiences.</p>
 </section>
 
 <section id="work">
+    <div class="label">02 / THE PROJECT ARCHIVE</div>
     <h2>SELECTED WORK.</h2>
+
     <div class="projects">
-        <article class="project one">
-            <span>01 / CAMPAIGN</span>
-            <h3>Mind Your Language</h3>
-            <p>Language, awareness and mental health stigma.</p>
-        </article>
 
-        <article class="project two">
-            <span>02 / AWARENESS</span>
-            <h3>Every Life Matters</h3>
-            <p>Animals, environment and communication.</p>
-        </article>
+        <button class="project one" onclick="openProject(0)">
+            <div class="label">01 / CAMPAIGN</div>
+            <div class="art">
+                <div class="poster">
+                    MIND<br>YOUR<br><span>LANGUAGE.</span>
+                </div>
+            </div>
+            <div class="project-bottom">
+                <h3>Mind Your Language</h3>
+                <span class="arrow">↗</span>
+            </div>
+        </button>
 
-        <article class="project three">
-            <span>03 / ACADEMIC PROJECT</span>
-            <h3>SDG Project</h3>
-            <p>Exploring sustainable development goals.</p>
-        </article>
+        <button class="project two" onclick="openProject(1)">
+            <div class="label">02 / AWARENESS</div>
+            <div class="art">
+                <div class="globe">
+                    <b>EVERY LIFE<br>MATTERS.</b>
+                </div>
+            </div>
+            <div class="project-bottom">
+                <h3>Every Life Matters</h3>
+                <span class="arrow">↗</span>
+            </div>
+        </button>
+
+        <button class="project three" onclick="openProject(2)">
+            <div class="label">03 / SUSTAINABILITY</div>
+            <div class="art">
+                <div class="sdg"><b>SDG</b></div>
+            </div>
+            <div class="project-bottom">
+                <h3>SDG Project</h3>
+                <span class="arrow">↗</span>
+            </div>
+        </button>
+
+        <button class="project four" onclick="openProject(3)">
+            <div class="label">04 / RESEARCH</div>
+            <div class="art">
+                <div class="letters">
+                    Aa
+                    <div class="lens"></div>
+                </div>
+            </div>
+            <div class="project-bottom">
+                <h3>Research & Language</h3>
+                <span class="arrow">↗</span>
+            </div>
+        </button>
+
+    </div>
+</section>
+
+<section class="skills" id="skills">
+    <div class="label">03 / MY CAPABILITIES</div>
+    <h2>WHAT I BRING.</h2>
+
+    <div class="skill-list">
+        <span>Communication</span>
+        <span>Academic Research</span>
+        <span>Content Writing</span>
+        <span>Linguistic Analysis</span>
+        <span>Presentations</span>
+        <span>Creative Thinking</span>
+        <span>Cross-Cultural Communication</span>
+        <span>Team Collaboration</span>
     </div>
 </section>
 
 <footer id="contact">
-    <h2>LET'S CONNECT.</h2>
+    <div class="label">04 / GET IN TOUCH</div>
+    <h2>LET'S<br>CONNECT.</h2>
     <p>Open to cooperative training opportunities.</p>
     <p>Riyadh, Saudi Arabia</p>
-    <p>© JOUD STUDIO</p>
+    <hr>
+    <p>© 2026 JOUD STUDIO — PERSONAL PORTFOLIO</p>
 </footer>
+
+<dialog id="projectDialog" aria-labelledby="projectTitle">
+    <button class="close" aria-label="Close project" onclick="document.getElementById('projectDialog').close()">×</button>
+    <div class="label" id="projectCategory"></div>
+    <h3 id="projectTitle"></h3>
+    <p id="projectDescription"></p>
+    <hr>
+    <strong>AREAS EXPLORED</strong>
+    <p id="projectSkills"></p>
+</dialog>
+
+<script>
+const projects = [
+    {
+        category: "01 / LINGUISTIC AWARENESS CAMPAIGN",
+        title: "Mind Your Language",
+        description: "An academic awareness campaign exploring how language can reinforce mental health stigma, with a focus on labeling, negative connotations and the importance of responsible communication.",
+        skills: "Linguistic analysis, awareness campaigns, presentation design and teamwork."
+    },
+    {
+        category: "02 / ENVIRONMENTAL AWARENESS",
+        title: "Every Life Matters",
+        description: "An academic awareness project exploring animals, environmental responsibility and the role of communication in encouraging awareness.",
+        skills: "Awareness communication, creative presentation and collaboration."
+    },
+    {
+        category: "03 / SUSTAINABLE DEVELOPMENT",
+        title: "SDG Project",
+        description: "An academic project exploring the United Nations Sustainable Development Goals and the importance of sustainability.",
+        skills: "Research, sustainability awareness and academic communication."
+    },
+    {
+        category: "04 / ACADEMIC RESEARCH",
+        title: "Research & Language",
+        description: "A collection of academic work exploring applied linguistics, language analysis and research methods.",
+        skills: "Academic research, critical thinking, linguistic analysis and academic writing."
+    }
+];
+
+function openProject(index) {
+    const project = projects[index];
+
+    document.getElementById("projectCategory").textContent = project.category;
+    document.getElementById("projectTitle").textContent = project.title;
+    document.getElementById("projectDescription").textContent = project.description;
+    document.getElementById("projectSkills").textContent = project.skills;
+
+    document.getElementById("projectDialog").showModal();
+}
+</script>
 
 </body>
 </html>
