@@ -2,29 +2,179 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Joud Studio</title>
-    <style>
-        body {
-            background: #D8FF32;
-            color: #171717;
-            font-family: Arial, sans-serif;
-            padding: 8%;
-        }
-        h1 {
-            font-size: clamp(60px, 12vw, 150px);
-            letter-spacing: -5px;
-            margin-bottom: 20px;
-        }
-        p {
-            font-size: 24px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOUD STUDIO — Portfolio</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    background: #F6F0E6;
+    color: #171717;
+    font-family: Arial, sans-serif;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px 5%;
+    border-bottom: 2px solid;
+}
+nav a {
+    color: inherit;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+.hero {
+    padding: 70px 5%;
+    min-height: 80vh;
+    position: relative;
+    overflow: hidden;
+}
+h1 {
+    font-size: clamp(65px, 17vw, 240px);
+    line-height: .82;
+    letter-spacing: -.07em;
+    margin: 45px 0;
+}
+.blue {
+    color: #2449FF;
+}
+.tag {
+    display: inline-block;
+    background: #D8FF32;
+    border: 2px solid;
+    padding: 15px 25px;
+    font-weight: bold;
+    transform: rotate(-5deg);
+}
+.hero p {
+    font-size: 22px;
+    max-width: 550px;
+    line-height: 1.5;
+}
+.strip {
+    background: #FF4B35;
+    padding: 25px;
+    text-align: center;
+    font-size: clamp(20px, 4vw, 40px);
+    font-weight: 900;
+    border-block: 2px solid;
+}
+section {
+    padding: 80px 5%;
+}
+h2 {
+    font-size: clamp(40px, 8vw, 100px);
+    letter-spacing: -.05em;
+    margin: 0 0 30px;
+}
+.about {
+    background: #2449FF;
+    color: white;
+}
+.about p {
+    font-size: 25px;
+    max-width: 800px;
+    line-height: 1.6;
+}
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+.project {
+    border: 2px solid;
+    padding: 30px;
+    min-height: 240px;
+    transition: transform .3s, box-shadow .3s;
+}
+.project:hover {
+    transform: translateY(-8px);
+    box-shadow: 8px 8px #171717;
+}
+.project h3 {
+    font-size: 35px;
+}
+.one { background: #D8FF32; }
+.two { background: #FF4B35; }
+.three { background: #FFFFFF; }
+
+footer {
+    background: #171717;
+    color: white;
+    padding: 50px 5%;
+}
+</style>
 </head>
+
 <body>
-    <h1>JOUD<br>STUDIO.</h1>
-    <p>Language. Creativity. Communication.</p>
-    <p>Not your average portfolio.</p>
+
+<nav>
+    <strong>JOUD® STUDIO</strong>
+    <div>
+        <a href="#about">ABOUT</a>
+        <a href="#work">WORK</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <span class="tag">NOT YOUR AVERAGE PORTFOLIO</span>
+    <h1>JOUD<br><span class="blue">STUDIO.</span></h1>
+    <p>Exploring the intersection of language, creativity, communication and ideas.</p>
+</header>
+
+<div class="strip">
+    THINK DIFFERENT. COMMUNICATE BETTER.
+</div>
+
+<section class="about" id="about">
+    <h2>WHO AM I?</h2>
+    <p>
+        I'm Joud, an Applied Linguistics student
+        at Princess Nourah University with an
+        interest in communication, creativity,
+        research and strategic thinking.
+    </p>
+</section>
+
+<section id="work">
+    <h2>SELECTED WORK.</h2>
+    <div class="projects">
+        <article class="project one">
+            <span>01 / CAMPAIGN</span>
+            <h3>Mind Your Language</h3>
+            <p>Language, awareness and mental health stigma.</p>
+        </article>
+
+        <article class="project two">
+            <span>02 / AWARENESS</span>
+            <h3>Every Life Matters</h3>
+            <p>Animals, environment and communication.</p>
+        </article>
+
+        <article class="project three">
+            <span>03 / ACADEMIC PROJECT</span>
+            <h3>SDG Project</h3>
+            <p>Exploring sustainable development goals.</p>
+        </article>
+    </div>
+</section>
+
+<footer id="contact">
+    <h2>LET'S CONNECT.</h2>
+    <p>Open to cooperative training opportunities.</p>
+    <p>Riyadh, Saudi Arabia</p>
+    <p>© JOUD STUDIO</p>
+</footer>
+
 </body>
 </html>
