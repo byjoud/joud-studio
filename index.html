@@ -170,7 +170,7 @@ h2{font-weight:700;letter-spacing:-.075em}
 <footer id="contact" class="footer"><span class="mono">Available for CO-OP 2027</span><h2>LET'S<br>CONNECT.</h2><p>Good ideas start with a conversation.</p><a class="footer-email" href="mailto:joudy4450pnu@gmail.com">joudy4450pnu@gmail.com ↗</a><div class="hero-actions"><button class="action" type="button" data-open-cv>VIEW MY CV ↗</button></div><div class="footer-bottom mono"><span>Riyadh, Saudi Arabia</span><span>© 2026 JOUD STUDIO — DESIGNED WITH PURPOSE.</span></div></footer>
 <dialog id="cv-viewer" class="cv-viewer" aria-labelledby="cv-heading">
 <header class="cv-head"><h2 id="cv-heading">Curriculum Vitae</h2><button type="button" id="close-cv" aria-label="Close PDF">×</button></header>
-<div class="cv-tools"><a class="action" href="https://judy44500pnu-svg.github.io/joud-studio/JoudAlghamdiCv.pdf" download="JoudAlghamdiCv.pdf">DOWNLOAD PDF ↓</a><a class="cv-alternate" href="https://judy44500pnu-svg.github.io/joud-studio/JoudAlghamdiCv.pdf" target="_blank" rel="noopener noreferrer">OPEN PDF IN NEW TAB ↗</a></div>
+<div class="cv-tools"><a class="action" href="./JoudAlghamdiCv.pdf" download="JoudAlghamdiCv.pdf">DOWNLOAD PDF ↓</a><a class="cv-alternate" href="./JoudAlghamdiCv.pdf" target="_blank" rel="noopener noreferrer">OPEN PDF IN NEW TAB ↗</a></div>
 <iframe id="cv-frame" title="CV PDF preview" allowfullscreen></iframe>
 </dialog>
 
@@ -215,7 +215,7 @@ const skillTexts=Array.from(document.querySelectorAll('#skill-list span'),x=>x.t
 const content={
 about:{title:'ABOUT ME',html:'<h3>Meet Joud.</h3>'+about},
 work:{title:'PROJECT ARCHIVE',html:'<h3>Selected work.</h3>'+projects.map((p,i)=>'<button class="project-link" data-project="'+i+'">'+p.title+' ↗</button>').join('')},
-cv:{title:'MY CV',html:'<h3>Curriculum Vitae</h3><p>View my current CV as a PDF.</p><a class="action" href="https://judy44500pnu-svg.github.io/joud-studio/JoudAlghamdiCv.pdf">OPEN CV ↗</a>'},
+cv:{title:'MY CV',html:'<h3>Curriculum Vitae</h3><p>View my current CV as a PDF.</p><a class="action" href="./JoudAlghamdiCv.pdf">OPEN CV ↗</a>'},
 skills:{title:'SKILLS',html:'<h3>What I bring.</h3><p>'+skillTexts.join(' · ')+'</p>'},
 secret:{title:'SECRET FOUND!',html:'<h3>Nice find. ✳</h3><p>Good ideas start with a conversation.</p><p>Thank you for exploring Joud Studio.</p><a class="action" href="mailto:joudy4450pnu@gmail.com">SAY HELLO ↗</a>'}
 };
@@ -239,7 +239,7 @@ addEventListener('resize',()=>{document.querySelectorAll('.window').forEach(w=>{
 
 const cvViewer=document.getElementById('cv-viewer');
 const cvFrame=document.getElementById('cv-frame');
-const cvUrl='https://judy44500pnu-svg.github.io/joud-studio/JoudAlghamdiCv.pdf';
+const cvUrl='./JoudAlghamdiCv.pdf';
 let cvTrigger=null;
 document.querySelectorAll('[data-open-cv]').forEach(button=>button.addEventListener('click',()=>{
   cvTrigger=button;
